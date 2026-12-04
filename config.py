@@ -21,7 +21,7 @@ def google_news(query, lang="en"):
 FEEDS = [
     # Trump's own Truth Social posts, via an independent public archive.
     # The archive polls every few minutes, so expect some delay.
-    {"name": "Trump (Truth Social)", "url": "https://www.trumpstruth.org/feed", "weight": 2},
+    {"name": "Trump (Truth Social)", "url": "https://www.trumpstruth.org/feed", "weight": 3},
 
     # US markets & policy
     {"name": "News: Trump tariffs", "url": google_news('Trump tariffs'), "weight": 0},
@@ -60,20 +60,20 @@ CRYPTO = ["BTC-USD", "ETH-USD"]
 # so it is direction 0. Only clear phrases get a direction.
 RULES = [
     # --- Trade / tariffs ---
-    {"topic": "Tariffs (escalation)", "weight": 3, "direction": -1, "assets": US_BROAD + CHINA,
+    {"topic": "Tariffs (escalation)", "weight": 4, "direction": -1, "assets": US_BROAD + CHINA,
      "patterns": [r"\bnew tariffs?\b", r"\braise[sd]? tariffs?\b", r"\bimpos\w* tariffs?\b",
                   r"\btariffs? (?:hike|increase)", r"加徵關稅|加征关税|提高關稅"]},
-    {"topic": "Tariffs (relief)", "weight": 3, "direction": +1, "assets": US_BROAD + CHINA,
+    {"topic": "Tariffs (relief)", "weight": 4, "direction": +1, "assets": US_BROAD + CHINA,
      "patterns": [r"\btariffs? (?:pause|delay|suspend|cut|relief)", r"\b(?:pause|delay|suspen)\w*(?: (?:on|of|the|all))* tariffs?\b",
                   r"\btrade (?:deal|agreement|truce)\b", r"暫停關稅|贸易协议|貿易協議"]},
     {"topic": "Tariffs (general)", "weight": 1, "direction": 0, "assets": US_BROAD,
      "patterns": [r"\btariffs?\b", r"關稅|关税"]},
 
     # --- Fed / rates ---
-    {"topic": "Fed cut / dovish", "weight": 3, "direction": +1, "assets": US_BROAD + CRYPTO,
+    {"topic": "Fed cut / dovish", "weight": 4, "direction": +1, "assets": US_BROAD + CRYPTO,
      # only an actual decision, not "traders eye a rate cut"
      "patterns": [r"\bfed (?:cuts|lowers)\b", r"\b(?:cuts|lowers) (?:interest )?rates\b", r"降息"]},
-    {"topic": "Fed hike / hawkish", "weight": 3, "direction": -1, "assets": US_BROAD + CRYPTO,
+    {"topic": "Fed hike / hawkish", "weight": 4, "direction": -1, "assets": US_BROAD + CRYPTO,
      "patterns": [r"\bfed (?:hikes|raises)\b", r"\b(?:hikes|raises) (?:interest )?rates\b", r"加息"]},
     {"topic": "Fed (general)", "weight": 1, "direction": 0, "assets": US_BROAD,
      "patterns": [r"\bfed\b", r"\bpowell\b", r"federal reserve", r"\bFOMC\b", r"\brate (?:cut|hike)s?\b"]},
@@ -89,18 +89,18 @@ RULES = [
      "patterns": [r"\bdogecoin\b", r"\bdoge\b(?! department)"]},
 
     # --- Crypto ---
-    {"topic": "Crypto positive", "weight": 3, "direction": +1, "assets": CRYPTO,
+    {"topic": "Crypto positive", "weight": 4, "direction": +1, "assets": CRYPTO,
      "patterns": [r"\bstrategic bitcoin reserve\b", r"\bbitcoin reserve\b", r"\b(?:etf|ETF) approv\w*",
                   r"\bcrypto bill (?:pass|sign)\w*"]},
-    {"topic": "Crypto negative", "weight": 3, "direction": -1, "assets": CRYPTO,
+    {"topic": "Crypto negative", "weight": 4, "direction": -1, "assets": CRYPTO,
      "patterns": [r"\bcrypto (?:ban|crackdown)\b", r"\bexchange hack\w*\b", r"\bexploit(?:ed)?\b.*\b(?:million|billion)\b"]},
     {"topic": "Crypto (general)", "weight": 1, "direction": 0, "assets": CRYPTO,
      "patterns": [r"\bbitcoin\b", r"\bcrypto\w*\b", r"\bethereum\b", r"比特幣|比特币|加密貨幣"]},
 
     # --- China policy ---
-    {"topic": "China easing / stimulus", "weight": 3, "direction": +1, "assets": CHINA,
+    {"topic": "China easing / stimulus", "weight": 4, "direction": +1, "assets": CHINA,
      "patterns": [r"降準|降准|降息|刺激|寬鬆|宽松", r"\bstimulus\b", r"\bPBOC (?:cut|eas)\w*", r"\brrr cut\b"]},
-    {"topic": "China policy meeting", "weight": 2, "direction": 0, "assets": CHINA,
+    {"topic": "China policy meeting", "weight": 3, "direction": 0, "assets": CHINA,
      "patterns": [r"中央經濟工作會議|中央经济工作会议|政治局|兩會|两会|五年規劃|五年规划",
                   r"central economic work conference", r"\bpolitburo\b", r"\btwo sessions\b"]},
     {"topic": "China regulation (CSRC)", "weight": 1, "direction": 0, "assets": CHINA,
@@ -114,7 +114,7 @@ RULES = [
 # ---------------------------------------------------------------------------
 # 4. BEHAVIOUR
 # ---------------------------------------------------------------------------
-ALERT_THRESHOLD = 3        # item score needed to send an instant Telegram alert
+ALERT_THRESHOLD = 4        # item score needed to send an instant Telegram alert
 MAX_ALERTS_PER_RUN = 6     # extra items go into the daily digest instead of spamming you
 MAX_ITEM_AGE_HOURS = 6     # ignore news older than this
 DIGEST_HOUR_HKT = 8        # daily digest at 08:00 Hong Kong time
