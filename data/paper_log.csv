@@ -1,1 +1,13 @@
 alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price,ret_1h,ret_1d,status
+20261204054621-0,2026-12-04T02:36:42+00:00,News: Elon Musk,Musk / Tesla,Elon Musk’s Tesla-SpaceX Merger Reportedly Near—$1.6B in Bitcoin on the Line - Bitcoin News,TSLA,0,,,,,open
+20261204054621-0,2026-12-04T02:36:42+00:00,News: Elon Musk,Musk / Tesla,Elon Musk’s Tesla-SpaceX Merger Reportedly Near—$1.6B in Bitcoin on the Line - Bitcoin News,BTC-USD,0,2026-12-04T02:37:00+00:00,51873.9,0.01085,,open
+20261204054621-0,2026-12-04T02:36:42+00:00,News: Elon Musk,Musk / Tesla,Elon Musk’s Tesla-SpaceX Merger Reportedly Near—$1.6B in Bitcoin on the Line - Bitcoin News,ETH-USD,0,2026-12-04T02:37:00+00:00,1591.08,0.00445,,open
+20261204054623-3,2026-12-04T03:30:55+00:00,News: Elon Musk,Musk / Tesla,"Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto P - Benzinga",TSLA,0,,,,,open
+20261204054623-3,2026-12-04T03:30:55+00:00,News: Elon Musk,Musk / Tesla,"Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto P - Benzinga",BTC-USD,0,2026-12-04T03:31:00+00:00,52433.1,-0.00794,,open
+20261204054623-3,2026-12-04T03:30:55+00:00,News: Elon Musk,Musk / Tesla,"Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto P - Benzinga",ETH-USD,0,2026-12-04T03:31:00+00:00,1596.54,-0.00676,,open
+20261204054625-6,2026-12-04T00:00:11+00:00,News: Elon Musk,Musk / Tesla,"Musk Defends Bitcoin at Tesla Shareholder Meeting: ""Brilliant Scarcity Design, Bright Long-Term Outlook"" - BigGo Finance",TSLA,0,,,,,open
+20261204054625-6,2026-12-04T00:00:11+00:00,News: Elon Musk,Musk / Tesla,"Musk Defends Bitcoin at Tesla Shareholder Meeting: ""Brilliant Scarcity Design, Bright Long-Term Outlook"" - BigGo Finance",BTC-USD,0,2026-12-04T00:01:00+00:00,52845,0.00172,,open
+20261204054625-6,2026-12-04T00:00:11+00:00,News: Elon Musk,Musk / Tesla,"Musk Defends Bitcoin at Tesla Shareholder Meeting: ""Brilliant Scarcity Design, Bright Long-Term Outlook"" - BigGo Finance",ETH-USD,0,2026-12-04T00:01:00+00:00,1612.99,-0.00140,,open
+20261204054627-9,2026-12-04T04:06:00+00:00,新聞: 中國政策,China policy meeting,中國政治局會議前瞻：2027年GDP增速估放緩至4.5%，擴內需與穩樓市股市成主線 - BigGo 財經,FXI,0,,,,,open
+20261204054627-9,2026-12-04T04:06:00+00:00,新聞: 中國政策,China policy meeting,中國政治局會議前瞻：2027年GDP增速估放緩至4.5%，擴內需與穩樓市股市成主線 - BigGo 財經,ASHR,0,,,,,open
+20261204054627-9,2026-12-04T04:06:00+00:00,新聞: 中國政策,China policy meeting,中國政治局會議前瞻：2027年GDP增速估放緩至4.5%，擴內需與穩樓市股市成主線 - BigGo 財經,^HSI,0,2026-12-04T05:00:00+00:00,22375.9,,,open
