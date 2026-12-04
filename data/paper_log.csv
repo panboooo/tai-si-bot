@@ -10,4 +10,26 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261204054625-6,2026-12-04T00:00:11+00:00,News: Elon Musk,Musk / Tesla,"Musk Defends Bitcoin at Tesla Shareholder Meeting: ""Brilliant Scarcity Design, Bright Long-Term Outlook"" - BigGo Finance",ETH-USD,0,2026-12-04T00:01:00+00:00,1612.99,-0.00140,,open
 20261204054627-9,2026-12-04T04:06:00+00:00,新聞: 中國政策,China policy meeting,中國政治局會議前瞻：2027年GDP增速估放緩至4.5%，擴內需與穩樓市股市成主線 - BigGo 財經,FXI,0,,,,,open
 20261204054627-9,2026-12-04T04:06:00+00:00,新聞: 中國政策,China policy meeting,中國政治局會議前瞻：2027年GDP增速估放緩至4.5%，擴內需與穩樓市股市成主線 - BigGo 財經,ASHR,0,,,,,open
-20261204054627-9,2026-12-04T04:06:00+00:00,新聞: 中國政策,China policy meeting,中國政治局會議前瞻：2027年GDP增速估放緩至4.5%，擴內需與穩樓市股市成主線 - BigGo 財經,^HSI,0,2026-12-04T05:00:00+00:00,22375.9,,,open
+20261204054627-9,2026-12-04T04:06:00+00:00,新聞: 中國政策,China policy meeting,中國政治局會議前瞻：2027年GDP增速估放緩至4.5%，擴內需與穩樓市股市成主線 - BigGo 財經,^HSI,0,2026-12-04T05:00:00+00:00,22375.9,-0.00405,,open
+20261204063155-12,2026-12-04T05:02:58+00:00,News: Geopolitics,Geopolitics escalation,Iran courts its neighbors as it seeks relief from the US blockade and sanctions - Toronto Star,SPY,0,,,,,open
+20261204063155-12,2026-12-04T05:02:58+00:00,News: Geopolitics,Geopolitics escalation,Iran courts its neighbors as it seeks relief from the US blockade and sanctions - Toronto Star,^HSI,0,2026-12-04T05:03:00+00:00,22376.5,-0.00338,,open
+20261204063155-12,2026-12-04T05:02:58+00:00,News: Geopolitics,Geopolitics escalation,Iran courts its neighbors as it seeks relief from the US blockade and sanctions - Toronto Star,CL=F,0,2026-12-04T05:03:00+00:00,83.56,0.00383,,open
+20261204063155-12,2026-12-04T05:02:58+00:00,News: Geopolitics,Geopolitics escalation,Iran courts its neighbors as it seeks relief from the US blockade and sanctions - Toronto Star,GC=F,0,2026-12-04T05:03:00+00:00,3692.8,-0.00590,,open
+20261204063155-12,2026-12-04T05:02:58+00:00,News: Geopolitics,Geopolitics escalation,Iran courts its neighbors as it seeks relief from the US blockade and sanctions - Toronto Star,FXI,0,,,,,open
+20261204063155-12,2026-12-04T05:02:58+00:00,News: Geopolitics,Geopolitics escalation,Iran courts its neighbors as it seeks relief from the US blockade and sanctions - Toronto Star,ASHR,0,,,,,open
+20261204063157-18,2026-12-04T02:58:01+00:00,News: Big tech earnings,Trump on markets,Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries - FOREX.com,SPY,0,,,,,open
+20261204063157-18,2026-12-04T02:58:01+00:00,News: Big tech earnings,Trump on markets,Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries - FOREX.com,QQQ,0,,,,,open
+20261204063157-18,2026-12-04T02:58:01+00:00,News: Big tech earnings,Trump on markets,Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries - FOREX.com,NVDA,0,,,,,open
+20261204063159-21,2026-12-04T04:36:00+00:00,News: Japan / BOJ / yen,Fed (general),Yen Intervention Risk Persists Between Japan and Fed Meetings - www.tokenpost.com,SPY,0,,,,,open
+20261204063159-21,2026-12-04T04:36:00+00:00,News: Japan / BOJ / yen,Fed (general),Yen Intervention Risk Persists Between Japan and Fed Meetings - www.tokenpost.com,QQQ,0,,,,,open
+20261204063159-21,2026-12-04T04:36:00+00:00,News: Japan / BOJ / yen,Fed (general),Yen Intervention Risk Persists Between Japan and Fed Meetings - www.tokenpost.com,JPY=X,0,2026-12-04T04:36:00+00:00,160.864,-0.00075,,open
+20261204063159-21,2026-12-04T04:36:00+00:00,News: Japan / BOJ / yen,Fed (general),Yen Intervention Risk Persists Between Japan and Fed Meetings - www.tokenpost.com,^N225,0,2026-12-04T04:36:00+00:00,60536.9,-0.00817,,open
+20261204063201-25,2026-12-04T04:21:25+00:00,News: US stocks,Trump on markets,Nasdaq futures slide 1.6% on OpenAI funding questions; nonfarm payrolls awaited - Investing.com,SPY,0,,,,,open
+20261204063201-25,2026-12-04T04:21:25+00:00,News: US stocks,Trump on markets,Nasdaq futures slide 1.6% on OpenAI funding questions; nonfarm payrolls awaited - Investing.com,QQQ,0,,,,,open
+20261204063202-27,2026-12-04T05:49:55+00:00,News: Elon Musk,Trump on markets,Elon Musk Calls Jensen Huang’s Senate Hearings ‘Fake’ - NVIDIA (NASDAQ:NVDA) - Benzinga,SPY,0,,,,,open
+20261204063202-27,2026-12-04T05:49:55+00:00,News: Elon Musk,Trump on markets,Elon Musk Calls Jensen Huang’s Senate Hearings ‘Fake’ - NVIDIA (NASDAQ:NVDA) - Benzinga,QQQ,0,,,,,open
+20261204063202-27,2026-12-04T05:49:55+00:00,News: Elon Musk,Trump on markets,Elon Musk Calls Jensen Huang’s Senate Hearings ‘Fake’ - NVIDIA (NASDAQ:NVDA) - Benzinga,NVDA,0,,,,,open
+20261204063204-30,2026-12-04T05:25:18+00:00,News: US inflation & jobs,US inflation cool,Thai Inflation Slows to 3.13% in November as Fuel Prices Fall - kaohoon international,SPY,1,,,,,open
+20261204063204-30,2026-12-04T05:25:18+00:00,News: US inflation & jobs,US inflation cool,Thai Inflation Slows to 3.13% in November as Fuel Prices Fall - kaohoon international,QQQ,1,,,,,open
+20261204063204-30,2026-12-04T05:25:18+00:00,News: US inflation & jobs,US inflation cool,Thai Inflation Slows to 3.13% in November as Fuel Prices Fall - kaohoon international,BTC-USD,1,2026-12-04T05:26:00+00:00,51545.7,0.00412,,open
+20261204063204-30,2026-12-04T05:25:18+00:00,News: US inflation & jobs,US inflation cool,Thai Inflation Slows to 3.13% in November as Fuel Prices Fall - kaohoon international,ETH-USD,1,2026-12-04T05:26:00+00:00,1569.91,-0.01109,,open
