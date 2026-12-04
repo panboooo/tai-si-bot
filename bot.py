@@ -225,6 +225,147 @@ def last_price(ticker):
     return float(s.iloc[-1])
 
 
+_daily_cache = {}
+
+
+def daily_bars(ticker):
+    if ticker in _daily_cache:
+        return _daily_cache[ticker]
+    series = None
+    try:
+        import yfinance as yf
+        df = yf.Ticker(ticker).history(period="10d", interval="1d", auto_adjust=False)
+        if df is not None and not df.empty:
+            series = df["Close"].dropna()
+    except Exception as e:
+        print(f"Daily price fetch failed for {ticker}: {e}")
+    _daily_cache[ticker] = series
+    return series
+
+
+# ---------------------------------------------------------------------------
+# Price-move alerts
+# ---------------------------------------------------------------------------
+def fmt_move(value, absolute=False):
+    return f"{value:+.2f} pts" if absolute else f"{value:+.1%}"
+
+
+def price_move_alerts(state):
+    """Alert on big moves even when no news matched. Each move alerts once."""
+    now = datetime.now(timezone.utc)
+    sent = state.setdefault("price_alerts", {})
+    messages = []
+    for ticker, label, limits in config.PRICE_WATCH:
+        mins = minute_bars(ticker)
+        cur = float(mins.iloc[-1]) if mins is not None and not mins.empty else None
+        fresh = mins is not None and not mins.empty and now - mins.index[-1].to_pydatetime() < timedelta(hours=2)
+
+        # 1-hour move (only while the market is trading)
+        if "1h" in limits and fresh and cur:
+            past = mins[mins.index <= mins.index[-1] - timedelta(minutes=60)]
+            if not past.empty:
+                move = cur / float(past.iloc[-1]) - 1
+                if abs(move) >= limits["1h"]:
+                    key = f"{ticker}|1h|{'up' if move > 0 else 'down'}"
+                    last = sent.get(key)
+                    if not last or now - datetime.fromisoformat(last) > timedelta(hours=3):
+                        sent[key] = now.isoformat()
+                        messages.append(f"{'🚀' if move > 0 else '🔻'} <b>{html.escape(label)}</b> {fmt_move(move)} "
+                                        f"in the last hour → {cur:,.2f}")
+
+        # move vs previous close
+        if "1d" in limits or "1d_abs" in limits:
+            daily = daily_bars(ticker)
+            if daily is None or len(daily) < 2:
+                continue
+            session = daily.index[-1].date()
+            if (now.date() - session).days > 4:
+                continue
+            prev = float(daily.iloc[-2])
+            price = cur if (cur and fresh) else float(daily.iloc[-1])
+            if "1d_abs" in limits:
+                move, hit, absolute = price - prev, abs(price - prev) >= limits["1d_abs"], True
+            else:
+                move, hit, absolute = price / prev - 1, abs(price / prev - 1) >= limits["1d"], False
+            if hit:
+                key = f"{ticker}|1d|{session}|{'up' if move > 0 else 'down'}"
+                if key not in sent:
+                    sent[key] = now.isoformat()
+                    messages.append(f"{'📈' if move > 0 else '📉'} <b>{html.escape(label)}</b> {fmt_move(move, absolute)} "
+                                    f"vs previous close → {price:,.2f}")
+    # forget old keys
+    cutoff = now - timedelta(days=5)
+    state["price_alerts"] = {k: v for k, v in sent.items() if datetime.fromisoformat(v) >= cutoff}
+    if messages:
+        send_telegram("⚡ <b>Big price moves</b>\n" + "\n".join(messages) +
+                      "\n<i>Check the news before reacting: a move alone isn't a reason.</i>")
+    state.setdefault("recent_moves", [])
+    state["recent_moves"] = ([{"time": now.isoformat(), "text": m} for m in messages] +
+                             [m for m in state["recent_moves"]
+                              if datetime.fromisoformat(m["time"]) >= now - timedelta(hours=24)])[:30]
+
+
+# ---------------------------------------------------------------------------
+# Economic calendar
+# ---------------------------------------------------------------------------
+def parse_event_time(raw):
+    try:
+        t = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+    except (ValueError, AttributeError):
+        return None
+    if t.tzinfo is None:  # Forex Factory default is US Eastern time
+        from zoneinfo import ZoneInfo
+        t = t.replace(tzinfo=ZoneInfo("America/New_York"))
+    return t.astimezone(timezone.utc)
+
+
+def load_calendar(state):
+    """Fetch at most every 6 hours (the feed asks for gentle use)."""
+    now = datetime.now(timezone.utc)
+    fetched = state.get("calendar_fetched")
+    if fetched and now - datetime.fromisoformat(fetched) < timedelta(hours=6) and state.get("calendar"):
+        return state["calendar"]
+    try:
+        r = requests.get(config.CALENDAR_URL, headers=UA, timeout=20)
+        r.raise_for_status()
+        events = []
+        for ev in r.json():
+            if ev.get("country") not in config.CALENDAR_CURRENCIES or ev.get("impact") not in config.CALENDAR_IMPACT:
+                continue
+            t = parse_event_time(ev.get("date"))
+            if t:
+                events.append({"title": ev.get("title", ""), "country": ev.get("country"), "time": t.isoformat(),
+                               "forecast": ev.get("forecast") or "", "previous": ev.get("previous") or ""})
+        state["calendar"], state["calendar_fetched"] = events, now.isoformat()
+    except Exception as e:
+        print(f"Calendar fetch failed: {e}")
+    return state.get("calendar", [])
+
+
+def fmt_event(ev):
+    t = datetime.fromisoformat(ev["time"]).astimezone(HKT)
+    extra = []
+    if ev["forecast"]:
+        extra.append(f"forecast {ev['forecast']}")
+    if ev["previous"]:
+        extra.append(f"prev {ev['previous']}")
+    tail = f" ({', '.join(extra)})" if extra else ""
+    return f"{t:%a %H:%M} {ev['country']} {html.escape(ev['title'])}{html.escape(tail)}"
+
+
+def calendar_heads_up(state, events):
+    now = datetime.now(timezone.utc)
+    warned = state.setdefault("calendar_warned", [])
+    soon = [ev for ev in events
+            if timedelta(0) <= datetime.fromisoformat(ev["time"]) - now <= timedelta(minutes=config.CALENDAR_HEADS_UP_MINUTES)
+            and f"{ev['country']}|{ev['title']}|{ev['time']}" not in warned]
+    if soon:
+        send_telegram("⏰ <b>High-impact data coming up</b>\n" + "\n".join("• " + fmt_event(ev) for ev in soon) +
+                      "\n<i>Expect volatility around the release.</i>")
+        warned += [f"{ev['country']}|{ev['title']}|{ev['time']}" for ev in soon]
+    state["calendar_warned"] = warned[-100:]
+
+
 def update_paper_log(rows):
     now = datetime.now(timezone.utc)
     for r in rows:
@@ -302,6 +443,26 @@ def daily_digest(state, rows):
         return
     recent = state.get("recent_items", [])
     lines = [f"☀️ <b>Daily digest — {now_hkt.strftime('%a %d %b')}</b>", ""]
+
+    # calendar: today and tomorrow (HKT)
+    events = state.get("calendar", [])
+    end = (now_hkt + timedelta(days=2)).replace(hour=0, minute=0, second=0, microsecond=0)
+    upcoming = [ev for ev in events
+                if now_hkt <= datetime.fromisoformat(ev["time"]).astimezone(HKT) < end]
+    lines.append("<b>📅 High-impact data, today & tomorrow (HKT):</b>")
+    if upcoming:
+        lines += ["• " + fmt_event(ev) for ev in sorted(upcoming, key=lambda e: e["time"])]
+    elif state.get("calendar_fetched"):
+        lines.append("None scheduled.")
+    else:
+        lines.append("Calendar unavailable right now.")
+    lines.append("")
+
+    moves = state.get("recent_moves", [])
+    if moves:
+        lines.append("<b>⚡ Big price moves (24h):</b>")
+        lines += [m["text"] for m in moves[:8]]
+        lines.append("")
     if recent:
         counts = {}
         for it in recent:
@@ -357,6 +518,15 @@ def main():
     state["recent_items"] = recent[-300:]
 
     rows = update_paper_log(rows)
+
+    # each of these is independent: one failing must not stop the others
+    for step in (lambda: price_move_alerts(state),
+                 lambda: calendar_heads_up(state, load_calendar(state))):
+        try:
+            step()
+        except Exception as e:
+            print(f"Step failed: {e}")
+
     daily_digest(state, rows)
 
     save_json(SEEN_FILE, trim_seen(seen))
