@@ -94,13 +94,22 @@ def send_telegram(text):
 # News
 # ---------------------------------------------------------------------------
 def fetch_feed(feed):
-    try:
-        r = requests.get(feed["url"], headers=UA, timeout=20)
-        r.raise_for_status()
-        return feedparser.parse(r.content).entries
-    except Exception as e:  # one broken feed must not stop the bot
-        print(f"Feed failed: {feed['name']}: {e}")
-        return []
+    # Google News rate-limits rapid requests (HTTP 429): pause between feeds,
+    # and if blocked, wait and try once more.
+    if "news.google.com" in feed["url"]:
+        time.sleep(4)
+    for attempt in (1, 2):
+        try:
+            r = requests.get(feed["url"], headers=UA, timeout=20)
+            if r.status_code == 429 and attempt == 1:
+                time.sleep(20)
+                continue
+            r.raise_for_status()
+            return feedparser.parse(r.content).entries
+        except Exception as e:  # one broken feed must not stop the bot
+            if attempt == 2:
+                print(f"Feed failed: {feed['name']}: {e}")
+    return []
 
 
 def entry_time(e):
