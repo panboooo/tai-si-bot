@@ -113,8 +113,8 @@ RULES = [
     {"topic": "Fed (general)", "weight": 1, "direction": 0, "assets": US_BROAD,
      "patterns": [r"\bfed\b", r"\bpowell\b", r"federal reserve", r"\bFOMC\b", r"\brate (?:cut|hike)s?\b"]},
 
-    # --- Trump talking about markets directly ---
-    {"topic": "Trump on markets", "weight": 2, "direction": 0, "assets": US_BROAD,
+    # --- Stock market mentions: 1 point (matters inside Trump's own posts, which start at 3) ---
+    {"topic": "Stock market mention", "weight": 1, "direction": 0, "assets": US_BROAD,
      "patterns": [r"\bstock market\b", r"\bdow\b", r"\bgreat time to buy\b", r"\bS&P\b", r"\bnasdaq\b"]},
 
     # --- Musk ---
@@ -147,14 +147,12 @@ RULES = [
 
     # --- 1. US economic data ---
     {"topic": "US inflation hot", "weight": 4, "direction": -1, "assets": US_BROAD + CRYPTO,
-     "patterns": [r"hotter[- ]than[- ]expected", r"\binflation (?:accelerat|jump|surg|heat|spik)\w*",
-                  r"\bCPI (?:beats?|tops|exceeds|jumps|surges)\b"]},
+     # US context required ("Thai inflation slows" must not count)
+     "patterns": [r"(?s)^(?=.*\b(?:US|U\.S\.|United States|America\w*|Fed|Federal Reserve|Wall Street)\b).*(?:hotter[- ]than[- ]expected|\binflation (?:accelerat|jump|surg|heat|spik)\w*|\bCPI (?:beats?|tops|exceeds|jumps|surges)\b)"]},
     {"topic": "US inflation cool", "weight": 4, "direction": +1, "assets": US_BROAD + CRYPTO,
-     "patterns": [r"cooler[- ]than[- ]expected", r"\binflation (?:cool|eas|slow)\w*",
-                  r"\bCPI (?:miss(?:es)?|falls|cools|eases)\b"]},
+     "patterns": [r"(?s)^(?=.*\b(?:US|U\.S\.|United States|America\w*|Fed|Federal Reserve|Wall Street)\b).*(?:cooler[- ]than[- ]expected|\binflation (?:cool|eas|slow)\w*|\bCPI (?:miss(?:es)?|falls|cools|eases)\b)"]},
     {"topic": "US jobs surprise", "weight": 4, "direction": 0, "assets": US_BROAD,
-     "patterns": [r"\bpayrolls? (?:surge|plunge|beat|miss|tumble|soar)\w*", r"\bjobs (?:shock|surprise)\b",
-                  r"\bunemployment (?:rate )?(?:jumps|surges|rises to)\b"]},
+     "patterns": [r"(?s)^(?=.*\b(?:US|U\.S\.|United States|America\w*|Fed|Federal Reserve|Wall Street)\b).*(?:\bpayrolls? (?:surge|plunge|beat|miss|tumble|soar)\w*|\bjobs (?:shock|surprise)\b|\bunemployment (?:rate )?(?:jumps|surges|rises to)\b)"]},
     {"topic": "US data (general)", "weight": 2, "direction": 0, "assets": US_BROAD,
      "patterns": [r"\bCPI\b", r"\bPCE\b", r"\b(?:non-?farm )?payrolls\b", r"\bjobs report\b", r"\bunemployment rate\b"]},
 
