@@ -1,13 +1,13 @@
 alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price,ret_1h,ret_1d,status
 20261204054621-0,2026-12-04T02:36:42+00:00,News: Elon Musk,Musk / Tesla,Elon Musk’s Tesla-SpaceX Merger Reportedly Near—$1.6B in Bitcoin on the Line - Bitcoin News,TSLA,0,2026-12-04T14:30:00+00:00,424.125,-0.03174,,open
-20261204054621-0,2026-12-04T02:36:42+00:00,News: Elon Musk,Musk / Tesla,Elon Musk’s Tesla-SpaceX Merger Reportedly Near—$1.6B in Bitcoin on the Line - Bitcoin News,BTC-USD,0,2026-12-04T02:37:00+00:00,51873.9,0.01085,,open
-20261204054621-0,2026-12-04T02:36:42+00:00,News: Elon Musk,Musk / Tesla,Elon Musk’s Tesla-SpaceX Merger Reportedly Near—$1.6B in Bitcoin on the Line - Bitcoin News,ETH-USD,0,2026-12-04T02:37:00+00:00,1591.08,0.00445,,open
+20261204054621-0,2026-12-04T02:36:42+00:00,News: Elon Musk,Musk / Tesla,Elon Musk’s Tesla-SpaceX Merger Reportedly Near—$1.6B in Bitcoin on the Line - Bitcoin News,BTC-USD,0,2026-12-04T02:37:00+00:00,51873.9,0.01085,-0.15174,done
+20261204054621-0,2026-12-04T02:36:42+00:00,News: Elon Musk,Musk / Tesla,Elon Musk’s Tesla-SpaceX Merger Reportedly Near—$1.6B in Bitcoin on the Line - Bitcoin News,ETH-USD,0,2026-12-04T02:37:00+00:00,1591.08,0.00445,-0.12857,done
 20261204054623-3,2026-12-04T03:30:55+00:00,News: Elon Musk,Musk / Tesla,"Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto P - Benzinga",TSLA,0,2026-12-04T14:30:00+00:00,424.125,-0.03174,,open
-20261204054623-3,2026-12-04T03:30:55+00:00,News: Elon Musk,Musk / Tesla,"Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto P - Benzinga",BTC-USD,0,2026-12-04T03:31:00+00:00,52433.1,-0.00794,,open
-20261204054623-3,2026-12-04T03:30:55+00:00,News: Elon Musk,Musk / Tesla,"Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto P - Benzinga",ETH-USD,0,2026-12-04T03:31:00+00:00,1596.54,-0.00676,,open
+20261204054623-3,2026-12-04T03:30:55+00:00,News: Elon Musk,Musk / Tesla,"Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto P - Benzinga",BTC-USD,0,2026-12-04T03:31:00+00:00,52433.1,-0.00794,-0.15331,done
+20261204054623-3,2026-12-04T03:30:55+00:00,News: Elon Musk,Musk / Tesla,"Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto P - Benzinga",ETH-USD,0,2026-12-04T03:31:00+00:00,1596.54,-0.00676,-0.12738,done
 20261204054625-6,2026-12-04T00:00:11+00:00,News: Elon Musk,Musk / Tesla,"Musk Defends Bitcoin at Tesla Shareholder Meeting: ""Brilliant Scarcity Design, Bright Long-Term Outlook"" - BigGo Finance",TSLA,0,2026-12-04T14:30:00+00:00,424.125,-0.03174,,open
-20261204054625-6,2026-12-04T00:00:11+00:00,News: Elon Musk,Musk / Tesla,"Musk Defends Bitcoin at Tesla Shareholder Meeting: ""Brilliant Scarcity Design, Bright Long-Term Outlook"" - BigGo Finance",BTC-USD,0,2026-12-04T00:01:00+00:00,52845,0.00172,,open
-20261204054625-6,2026-12-04T00:00:11+00:00,News: Elon Musk,Musk / Tesla,"Musk Defends Bitcoin at Tesla Shareholder Meeting: ""Brilliant Scarcity Design, Bright Long-Term Outlook"" - BigGo Finance",ETH-USD,0,2026-12-04T00:01:00+00:00,1612.99,-0.00140,,open
+20261204054625-6,2026-12-04T00:00:11+00:00,News: Elon Musk,Musk / Tesla,"Musk Defends Bitcoin at Tesla Shareholder Meeting: ""Brilliant Scarcity Design, Bright Long-Term Outlook"" - BigGo Finance",BTC-USD,0,2026-12-04T00:01:00+00:00,52845,0.00172,-0.14146,done
+20261204054625-6,2026-12-04T00:00:11+00:00,News: Elon Musk,Musk / Tesla,"Musk Defends Bitcoin at Tesla Shareholder Meeting: ""Brilliant Scarcity Design, Bright Long-Term Outlook"" - BigGo Finance",ETH-USD,0,2026-12-04T00:01:00+00:00,1612.99,-0.00140,-0.12364,done
 20261204054627-9,2026-12-04T04:06:00+00:00,新聞: 中國政策,China policy meeting,中國政治局會議前瞻：2027年GDP增速估放緩至4.5%，擴內需與穩樓市股市成主線 - BigGo 財經,FXI,0,2026-12-04T14:30:00+00:00,31.225,-0.00240,,open
 20261204054627-9,2026-12-04T04:06:00+00:00,新聞: 中國政策,China policy meeting,中國政治局會議前瞻：2027年GDP增速估放緩至4.5%，擴內需與穩樓市股市成主線 - BigGo 財經,ASHR,0,2026-12-04T14:30:00+00:00,30.3,-0.00297,,open
 20261204054627-9,2026-12-04T04:06:00+00:00,新聞: 中國政策,China policy meeting,中國政治局會議前瞻：2027年GDP增速估放緩至4.5%，擴內需與穩樓市股市成主線 - BigGo 財經,^HSI,0,2026-12-04T05:00:00+00:00,22375.9,-0.00405,,open
@@ -74,3 +74,24 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261204220809-72,2026-12-04T18:37:25+00:00,新聞: 中國政策,China easing / stimulus,國策料專注算力提質增效明年將延續穩增長 刺激力度有限 - 信報網站,FXI,1,2026-12-04T18:38:00+00:00,31.1,0.00193,,open
 20261204220809-72,2026-12-04T18:37:25+00:00,新聞: 中國政策,China easing / stimulus,國策料專注算力提質增效明年將延續穩增長 刺激力度有限 - 信報網站,ASHR,1,2026-12-04T18:38:00+00:00,30.255,0.00050,,open
 20261204220809-72,2026-12-04T18:37:25+00:00,新聞: 中國政策,China easing / stimulus,國策料專注算力提質增效明年將延續穩增長 刺激力度有限 - 信報網站,^HSI,1,,,,,open
+20261205034641-75,2026-12-05T03:16:35+00:00,新聞: 人行/證監會,China easing / stimulus,美國就業市場降溫推動降息預期 半導體設備與電源晶片廠成焦點 - LIFE 生活網,FXI,1,,,,,open
+20261205034641-75,2026-12-05T03:16:35+00:00,新聞: 人行/證監會,China easing / stimulus,美國就業市場降溫推動降息預期 半導體設備與電源晶片廠成焦點 - LIFE 生活網,ASHR,1,,,,,open
+20261205034641-75,2026-12-05T03:16:35+00:00,新聞: 人行/證監會,China easing / stimulus,美國就業市場降溫推動降息預期 半導體設備與電源晶片廠成焦點 - LIFE 生活網,^HSI,1,,,,,open
+20261205034641-75,2026-12-05T03:16:35+00:00,新聞: 人行/證監會,China easing / stimulus,美國就業市場降溫推動降息預期 半導體設備與電源晶片廠成焦點 - LIFE 生活網,NVDA,1,,,,,open
+20261205034641-75,2026-12-05T03:16:35+00:00,新聞: 人行/證監會,China easing / stimulus,美國就業市場降溫推動降息預期 半導體設備與電源晶片廠成焦點 - LIFE 生活網,QQQ,1,,,,,open
+20261205034643-80,2026-12-04T22:46:00+00:00,News: Big tech earnings,Fed (general),"Stock Market Falls Amid OpenAI, Nvidia Drama; Fed Meeting, Broadcom Earnings Due - Investor's Business Daily",SPY,0,,,,,open
+20261205034643-80,2026-12-04T22:46:00+00:00,News: Big tech earnings,Fed (general),"Stock Market Falls Amid OpenAI, Nvidia Drama; Fed Meeting, Broadcom Earnings Due - Investor's Business Daily",QQQ,0,,,,,open
+20261205034643-80,2026-12-04T22:46:00+00:00,News: Big tech earnings,Fed (general),"Stock Market Falls Amid OpenAI, Nvidia Drama; Fed Meeting, Broadcom Earnings Due - Investor's Business Daily",NVDA,0,,,,,open
+20261205034646-83,2026-12-05T00:05:47+00:00,News: Trump tariffs,Tariffs (escalation),Canadian politician says Trump’s new tariffs would cost Americans money - CNN,SPY,-1,,,,,open
+20261205034646-83,2026-12-05T00:05:47+00:00,News: Trump tariffs,Tariffs (escalation),Canadian politician says Trump’s new tariffs would cost Americans money - CNN,QQQ,-1,,,,,open
+20261205034646-83,2026-12-05T00:05:47+00:00,News: Trump tariffs,Tariffs (escalation),Canadian politician says Trump’s new tariffs would cost Americans money - CNN,FXI,-1,,,,,open
+20261205034646-83,2026-12-05T00:05:47+00:00,News: Trump tariffs,Tariffs (escalation),Canadian politician says Trump’s new tariffs would cost Americans money - CNN,ASHR,-1,,,,,open
+20261205034646-83,2026-12-05T00:05:47+00:00,News: Trump tariffs,Tariffs (escalation),Canadian politician says Trump’s new tariffs would cost Americans money - CNN,^HSI,-1,,,,,open
+20261205034648-88,2026-12-05T00:42:31+00:00,News: Elon Musk,Musk / Tesla,Tesla Optimus revenue forecast: Musk’s 80% estimate - NeoTeo,TSLA,0,,,,,open
+20261205034649-89,2026-12-05T02:36:55+00:00,新聞: 內地樓市,China property (general),【淡水28層廢墟砍41億流標 「雙北3大爛尾案」救援名單曝光】 被稱為北台灣房地產最大悲劇... （#01J） - Facebook,FXI,0,,,,,open
+20261205034649-89,2026-12-05T02:36:55+00:00,新聞: 內地樓市,China property (general),【淡水28層廢墟砍41億流標 「雙北3大爛尾案」救援名單曝光】 被稱為北台灣房地產最大悲劇... （#01J） - Facebook,ASHR,0,,,,,open
+20261205034649-89,2026-12-05T02:36:55+00:00,新聞: 內地樓市,China property (general),【淡水28層廢墟砍41億流標 「雙北3大爛尾案」救援名單曝光】 被稱為北台灣房地產最大悲劇... （#01J） - Facebook,^HSI,0,,,,,open
+20261205034649-89,2026-12-05T02:36:55+00:00,新聞: 內地樓市,China property (general),【淡水28層廢墟砍41億流標 「雙北3大爛尾案」救援名單曝光】 被稱為北台灣房地產最大悲劇... （#01J） - Facebook,CL=F,0,,,,,open
+20261205034649-89,2026-12-05T02:36:55+00:00,新聞: 內地樓市,China property (general),【淡水28層廢墟砍41億流標 「雙北3大爛尾案」救援名單曝光】 被稱為北台灣房地產最大悲劇... （#01J） - Facebook,GC=F,0,,,,,open
+20261205034651-94,2026-12-05T00:37:00+00:00,News: Big tech earnings,Chips / export controls,"Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing - Yahoo Finance",NVDA,0,,,,,open
+20261205034651-94,2026-12-05T00:37:00+00:00,News: Big tech earnings,Chips / export controls,"Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing - Yahoo Finance",QQQ,0,,,,,open
