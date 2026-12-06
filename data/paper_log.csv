@@ -109,3 +109,8 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261205211549-106,2026-12-05T15:50:19+00:00,News: Japan / BOJ / yen,Yen intervention,"Possibility of another yen intervention questioned, Jeroen Blokland notes - Traders Union",^N225,0,,,,,open
 20261205211551-108,2026-12-05T19:57:11+00:00,News: Big tech earnings,Chips / export controls,"Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? - The Globe and Mail",NVDA,0,,,,,open
 20261205211551-108,2026-12-05T19:57:11+00:00,News: Big tech earnings,Chips / export controls,"Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? - The Globe and Mail",QQQ,0,,,,,open
+20261206023619-110,2026-12-06T02:07:00+00:00,News: Fed / rates,Fed (general),"Fed Rate Decision, CPI and Ethereum Upgrades Shape Next Week - www.tokenpost.com",SPY,0,,,,,open
+20261206023619-110,2026-12-06T02:07:00+00:00,News: Fed / rates,Fed (general),"Fed Rate Decision, CPI and Ethereum Upgrades Shape Next Week - www.tokenpost.com",QQQ,0,,,,,open
+20261206023619-110,2026-12-06T02:07:00+00:00,News: Fed / rates,Fed (general),"Fed Rate Decision, CPI and Ethereum Upgrades Shape Next Week - www.tokenpost.com",BTC-USD,0,2026-12-06T02:07:00+00:00,43702,,,open
+20261206023619-110,2026-12-06T02:07:00+00:00,News: Fed / rates,Fed (general),"Fed Rate Decision, CPI and Ethereum Upgrades Shape Next Week - www.tokenpost.com",ETH-USD,0,2026-12-06T02:07:00+00:00,1359.08,,,open
+20261206023621-114,2026-12-06T01:33:55+00:00,News: Big tech earnings,Musk / Tesla,SpaceX Out-Earned Tesla 3.9x in Q3 on Half the Revenue - FourWeekMBA,TSLA,0,,,,,open
