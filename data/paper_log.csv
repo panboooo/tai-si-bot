@@ -230,12 +230,12 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261209070025-228,2026-12-09T01:08:53+00:00,新聞: 香港市場,China policy meeting,政治局定調擴內需 港股見政策底？寧德時代跌穿300元可吸納？保濟元和招股值唔值得抽？ - 香港經濟日報HKET,FXI,0,2026-12-09T14:30:00+00:00,31.405,-0.00287,-0.00446,done
 20261209070025-228,2026-12-09T01:08:53+00:00,新聞: 香港市場,China policy meeting,政治局定調擴內需 港股見政策底？寧德時代跌穿300元可吸納？保濟元和招股值唔值得抽？ - 香港經濟日報HKET,ASHR,0,2026-12-09T14:30:00+00:00,30.07,0.00366,0.00382,done
 20261209070025-228,2026-12-09T01:08:53+00:00,新聞: 香港市場,China policy meeting,政治局定調擴內需 港股見政策底？寧德時代跌穿300元可吸納？保濟元和招股值唔值得抽？ - 香港經濟日報HKET,^HSI,0,2026-12-09T01:30:00+00:00,22375.9,0.00158,-0.00008,done
-20261209221927-231,2026-12-09T21:02:59+00:00,News: US stocks,Fed hike / hawkish,"S&P 500 finishes about flat after Fed raises rates, flags more hikes - Reuters",SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,,open
-20261209221927-231,2026-12-09T21:02:59+00:00,News: US stocks,Fed hike / hawkish,"S&P 500 finishes about flat after Fed raises rates, flags more hikes - Reuters",QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,,open
+20261209221927-231,2026-12-09T21:02:59+00:00,News: US stocks,Fed hike / hawkish,"S&P 500 finishes about flat after Fed raises rates, flags more hikes - Reuters",SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,-0.02185,done
+20261209221927-231,2026-12-09T21:02:59+00:00,News: US stocks,Fed hike / hawkish,"S&P 500 finishes about flat after Fed raises rates, flags more hikes - Reuters",QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,-0.02256,done
 20261209221927-231,2026-12-09T21:02:59+00:00,News: US stocks,Fed hike / hawkish,"S&P 500 finishes about flat after Fed raises rates, flags more hikes - Reuters",BTC-USD,-1,2026-12-09T21:03:00+00:00,50109.3,-0.00207,-0.05557,done
 20261209221927-231,2026-12-09T21:02:59+00:00,News: US stocks,Fed hike / hawkish,"S&P 500 finishes about flat after Fed raises rates, flags more hikes - Reuters",ETH-USD,-1,2026-12-09T21:03:00+00:00,1506.14,-0.00184,-0.02848,done
-20261209221928-235,2026-12-09T21:38:24+00:00,News: US stocks,Fed hike / hawkish,"S&P 500 finishes near flat after Fed raises rates, flags more hikes - Yahoo Finance",SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,,open
-20261209221928-235,2026-12-09T21:38:24+00:00,News: US stocks,Fed hike / hawkish,"S&P 500 finishes near flat after Fed raises rates, flags more hikes - Yahoo Finance",QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,,open
+20261209221928-235,2026-12-09T21:38:24+00:00,News: US stocks,Fed hike / hawkish,"S&P 500 finishes near flat after Fed raises rates, flags more hikes - Yahoo Finance",SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,-0.02185,done
+20261209221928-235,2026-12-09T21:38:24+00:00,News: US stocks,Fed hike / hawkish,"S&P 500 finishes near flat after Fed raises rates, flags more hikes - Yahoo Finance",QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,-0.02256,done
 20261209221928-235,2026-12-09T21:38:24+00:00,News: US stocks,Fed hike / hawkish,"S&P 500 finishes near flat after Fed raises rates, flags more hikes - Yahoo Finance",BTC-USD,-1,2026-12-09T21:39:00+00:00,50200.7,0.00138,-0.05621,done
 20261209221928-235,2026-12-09T21:38:24+00:00,News: US stocks,Fed hike / hawkish,"S&P 500 finishes near flat after Fed raises rates, flags more hikes - Yahoo Finance",ETH-USD,-1,2026-12-09T21:39:00+00:00,1509.2,-0.00042,-0.03279,done
 20261209221930-239,2026-12-09T20:23:00+00:00,News: Crypto,Fed hike / hawkish,"Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts - The Block",SPY,-1,2026-12-09T20:23:00+00:00,716.76,0.00441,-0.01677,done
@@ -252,45 +252,67 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261209221936-249,2026-12-09T19:21:36+00:00,News: Geopolitics,Geopolitics escalation,U.S. Pacific Commander Warns China's Taiwan Invasion Confidence Grows - 조선일보,^HSI,0,2026-12-10T01:30:00+00:00,22374.2,0.00582,-0.01460,done
 20261209221936-249,2026-12-09T19:21:36+00:00,News: Geopolitics,Geopolitics escalation,U.S. Pacific Commander Warns China's Taiwan Invasion Confidence Grows - 조선일보,CL=F,0,2026-12-09T19:22:00+00:00,82.08,-0.00524,-0.00231,done
 20261209221936-249,2026-12-09T19:21:36+00:00,News: Geopolitics,Geopolitics escalation,U.S. Pacific Commander Warns China's Taiwan Invasion Confidence Grows - 조선일보,GC=F,0,2026-12-09T19:22:00+00:00,3760.5,0.00601,-0.00816,done
-20261210104107-253,2026-12-10T10:27:06+00:00,新聞: 中國政策,China easing / stimulus,中國在中央經濟工作會議上釋放進一步貨幣寬鬆信號 - FXStreet,FXI,1,2026-12-10T14:30:00+00:00,31.265,-0.00592,,open
-20261210104107-253,2026-12-10T10:27:06+00:00,新聞: 中國政策,China easing / stimulus,中國在中央經濟工作會議上釋放進一步貨幣寬鬆信號 - FXStreet,ASHR,1,2026-12-10T14:30:00+00:00,30.185,-0.00348,,open
+20261210104107-253,2026-12-10T10:27:06+00:00,新聞: 中國政策,China easing / stimulus,中國在中央經濟工作會議上釋放進一步貨幣寬鬆信號 - FXStreet,FXI,1,2026-12-10T14:30:00+00:00,31.265,-0.00592,0.00528,done
+20261210104107-253,2026-12-10T10:27:06+00:00,新聞: 中國政策,China easing / stimulus,中國在中央經濟工作會議上釋放進一步貨幣寬鬆信號 - FXStreet,ASHR,1,2026-12-10T14:30:00+00:00,30.185,-0.00348,-0.00215,done
 20261210104107-253,2026-12-10T10:27:06+00:00,新聞: 中國政策,China easing / stimulus,中國在中央經濟工作會議上釋放進一步貨幣寬鬆信號 - FXStreet,^HSI,1,2026-12-11T01:30:00+00:00,22047.5,0.00255,,open
-20261210104110-256,2026-12-10T05:32:26+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Report Will Test Expectations for 2027 Fed Hikes - www.tokenpost.com,SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,,open
-20261210104110-256,2026-12-10T05:32:26+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Report Will Test Expectations for 2027 Fed Hikes - www.tokenpost.com,QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,,open
-20261210104110-256,2026-12-10T05:32:26+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Report Will Test Expectations for 2027 Fed Hikes - www.tokenpost.com,BTC-USD,-1,2026-12-10T05:33:00+00:00,48586.8,0.00199,,open
-20261210104110-256,2026-12-10T05:32:26+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Report Will Test Expectations for 2027 Fed Hikes - www.tokenpost.com,ETH-USD,-1,2026-12-10T05:33:00+00:00,1477.33,0.00488,,open
-20261210104112-260,2026-12-10T08:00:00+00:00,新聞: 中國政策,China policy meeting,陸中央經濟工作會議將登場！樓市股市就業消費四大焦點 2027政策「穩」字當頭 - 梅花新聞網,FXI,0,2026-12-10T14:30:00+00:00,31.265,-0.00592,,open
-20261210104112-260,2026-12-10T08:00:00+00:00,新聞: 中國政策,China policy meeting,陸中央經濟工作會議將登場！樓市股市就業消費四大焦點 2027政策「穩」字當頭 - 梅花新聞網,ASHR,0,2026-12-10T14:30:00+00:00,30.185,-0.00348,,open
-20261210104112-260,2026-12-10T08:00:00+00:00,新聞: 中國政策,China policy meeting,陸中央經濟工作會議將登場！樓市股市就業消費四大焦點 2027政策「穩」字當頭 - 梅花新聞網,^HSI,0,2026-12-10T08:00:00+00:00,22442,-0.01758,,open
-20261210104113-263,2026-12-10T06:33:00+00:00,新聞: 香港市場,Fed hike / hawkish,美聯儲加息 香港金管局上調基本利率至4.5厘 - hkcna.hk,SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,,open
-20261210104113-263,2026-12-10T06:33:00+00:00,新聞: 香港市場,Fed hike / hawkish,美聯儲加息 香港金管局上調基本利率至4.5厘 - hkcna.hk,QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,,open
-20261210104113-263,2026-12-10T06:33:00+00:00,新聞: 香港市場,Fed hike / hawkish,美聯儲加息 香港金管局上調基本利率至4.5厘 - hkcna.hk,BTC-USD,-1,2026-12-10T06:33:00+00:00,48683.5,-0.00380,,open
-20261210104113-263,2026-12-10T06:33:00+00:00,新聞: 香港市場,Fed hike / hawkish,美聯儲加息 香港金管局上調基本利率至4.5厘 - hkcna.hk,ETH-USD,-1,2026-12-10T06:33:00+00:00,1484.54,-0.00074,,open
-20261210104113-263,2026-12-10T06:33:00+00:00,新聞: 香港市場,Fed hike / hawkish,美聯儲加息 香港金管局上調基本利率至4.5厘 - hkcna.hk,^HSI,-1,2026-12-10T06:33:00+00:00,22458.3,0.00023,,open
-20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,,open
-20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,,open
-20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,BTC-USD,-1,2026-12-10T08:52:00+00:00,47658.1,0.00159,,open
-20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,ETH-USD,-1,2026-12-10T08:52:00+00:00,1456.43,0.00226,,open
+20261210104110-256,2026-12-10T05:32:26+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Report Will Test Expectations for 2027 Fed Hikes - www.tokenpost.com,SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,-0.02185,done
+20261210104110-256,2026-12-10T05:32:26+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Report Will Test Expectations for 2027 Fed Hikes - www.tokenpost.com,QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,-0.02256,done
+20261210104110-256,2026-12-10T05:32:26+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Report Will Test Expectations for 2027 Fed Hikes - www.tokenpost.com,BTC-USD,-1,2026-12-10T05:33:00+00:00,48586.8,0.00199,-0.03953,done
+20261210104110-256,2026-12-10T05:32:26+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Report Will Test Expectations for 2027 Fed Hikes - www.tokenpost.com,ETH-USD,-1,2026-12-10T05:33:00+00:00,1477.33,0.00488,-0.02045,done
+20261210104112-260,2026-12-10T08:00:00+00:00,新聞: 中國政策,China policy meeting,陸中央經濟工作會議將登場！樓市股市就業消費四大焦點 2027政策「穩」字當頭 - 梅花新聞網,FXI,0,2026-12-10T14:30:00+00:00,31.265,-0.00592,0.00528,done
+20261210104112-260,2026-12-10T08:00:00+00:00,新聞: 中國政策,China policy meeting,陸中央經濟工作會議將登場！樓市股市就業消費四大焦點 2027政策「穩」字當頭 - 梅花新聞網,ASHR,0,2026-12-10T14:30:00+00:00,30.185,-0.00348,-0.00215,done
+20261210104112-260,2026-12-10T08:00:00+00:00,新聞: 中國政策,China policy meeting,陸中央經濟工作會議將登場！樓市股市就業消費四大焦點 2027政策「穩」字當頭 - 梅花新聞網,^HSI,0,2026-12-10T08:00:00+00:00,22442,-0.01758,-0.01092,done
+20261210104113-263,2026-12-10T06:33:00+00:00,新聞: 香港市場,Fed hike / hawkish,美聯儲加息 香港金管局上調基本利率至4.5厘 - hkcna.hk,SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,-0.02185,done
+20261210104113-263,2026-12-10T06:33:00+00:00,新聞: 香港市場,Fed hike / hawkish,美聯儲加息 香港金管局上調基本利率至4.5厘 - hkcna.hk,QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,-0.02256,done
+20261210104113-263,2026-12-10T06:33:00+00:00,新聞: 香港市場,Fed hike / hawkish,美聯儲加息 香港金管局上調基本利率至4.5厘 - hkcna.hk,BTC-USD,-1,2026-12-10T06:33:00+00:00,48683.5,-0.00380,-0.04051,done
+20261210104113-263,2026-12-10T06:33:00+00:00,新聞: 香港市場,Fed hike / hawkish,美聯儲加息 香港金管局上調基本利率至4.5厘 - hkcna.hk,ETH-USD,-1,2026-12-10T06:33:00+00:00,1484.54,-0.00074,-0.02646,done
+20261210104113-263,2026-12-10T06:33:00+00:00,新聞: 香港市場,Fed hike / hawkish,美聯儲加息 香港金管局上調基本利率至4.5厘 - hkcna.hk,^HSI,-1,2026-12-10T06:33:00+00:00,22458.3,0.00023,-0.00978,done
+20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,-0.02185,done
+20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,-0.02256,done
+20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,BTC-USD,-1,2026-12-10T08:52:00+00:00,47658.1,0.00159,-0.02373,done
+20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,ETH-USD,-1,2026-12-10T08:52:00+00:00,1456.43,0.00226,-0.01105,done
 20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,^HSI,-1,2026-12-11T01:30:00+00:00,22047.5,0.00255,,open
-20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,,open
-20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,,open
-20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,BTC-USD,-1,2026-12-10T06:23:00+00:00,48730.9,-0.00477,,open
-20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,ETH-USD,-1,2026-12-10T06:23:00+00:00,1483.38,0.00020,,open
-20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,^HSI,-1,2026-12-10T06:23:00+00:00,22467.8,0.00053,,open
-20261211041324-278,2026-12-11T03:59:28+00:00,新聞: 中國政策,China easing / stimulus,中國貨幣市場：資金面仍穩健，中央經濟工作會議再提降準降息夯實寬鬆預期 - TradingView,FXI,1,,,,,open
-20261211041324-278,2026-12-11T03:59:28+00:00,新聞: 中國政策,China easing / stimulus,中國貨幣市場：資金面仍穩健，中央經濟工作會議再提降準降息夯實寬鬆預期 - TradingView,ASHR,1,,,,,open
-20261211041324-278,2026-12-11T03:59:28+00:00,新聞: 中國政策,China easing / stimulus,中國貨幣市場：資金面仍穩健，中央經濟工作會議再提降準降息夯實寬鬆預期 - TradingView,^HSI,1,,,,,open
-20261211041326-281,2026-12-11T03:54:14+00:00,News: Big tech earnings,Chips / export controls,"Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver? - TIKR.com",NVDA,1,,,,,open
-20261211041326-281,2026-12-11T03:54:14+00:00,News: Big tech earnings,Chips / export controls,"Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver? - TIKR.com",QQQ,1,,,,,open
-20261211041327-283,2026-12-11T01:52:28+00:00,新聞: 中國政策,China policy meeting,高盛：中央經濟工作會議強調防風險資本市場與房地產排序雙升(09:47) - 20261211 - 即時財經新聞 - 明報財經網,FXI,0,,,,,open
-20261211041327-283,2026-12-11T01:52:28+00:00,新聞: 中國政策,China policy meeting,高盛：中央經濟工作會議強調防風險資本市場與房地產排序雙升(09:47) - 20261211 - 即時財經新聞 - 明報財經網,ASHR,0,,,,,open
+20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,-0.02185,done
+20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,-0.02256,done
+20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,BTC-USD,-1,2026-12-10T06:23:00+00:00,48730.9,-0.00477,-0.04464,done
+20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,ETH-USD,-1,2026-12-10T06:23:00+00:00,1483.38,0.00020,-0.02893,done
+20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,^HSI,-1,2026-12-10T06:23:00+00:00,22467.8,0.00053,-0.01001,done
+20261211041324-278,2026-12-11T03:59:28+00:00,新聞: 中國政策,China easing / stimulus,中國貨幣市場：資金面仍穩健，中央經濟工作會議再提降準降息夯實寬鬆預期 - TradingView,FXI,1,2026-12-11T14:30:00+00:00,31.43,0.00016,,open
+20261211041324-278,2026-12-11T03:59:28+00:00,新聞: 中國政策,China easing / stimulus,中國貨幣市場：資金面仍穩健，中央經濟工作會議再提降準降息夯實寬鬆預期 - TradingView,ASHR,1,2026-12-11T14:30:00+00:00,30.12,0.00017,,open
+20261211041324-278,2026-12-11T03:59:28+00:00,新聞: 中國政策,China easing / stimulus,中國貨幣市場：資金面仍穩健，中央經濟工作會議再提降準降息夯實寬鬆預期 - TradingView,^HSI,1,2026-12-11T04:00:00+00:00,22190.4,-0.00011,,open
+20261211041326-281,2026-12-11T03:54:14+00:00,News: Big tech earnings,Chips / export controls,"Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver? - TIKR.com",NVDA,1,2026-12-11T14:30:00+00:00,125.72,-0.00390,,open
+20261211041326-281,2026-12-11T03:54:14+00:00,News: Big tech earnings,Chips / export controls,"Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver? - TIKR.com",QQQ,1,2026-12-11T14:30:00+00:00,634.87,0.00591,,open
+20261211041327-283,2026-12-11T01:52:28+00:00,新聞: 中國政策,China policy meeting,高盛：中央經濟工作會議強調防風險資本市場與房地產排序雙升(09:47) - 20261211 - 即時財經新聞 - 明報財經網,FXI,0,2026-12-11T14:30:00+00:00,31.43,0.00016,,open
+20261211041327-283,2026-12-11T01:52:28+00:00,新聞: 中國政策,China policy meeting,高盛：中央經濟工作會議強調防風險資本市場與房地產排序雙升(09:47) - 20261211 - 即時財經新聞 - 明報財經網,ASHR,0,2026-12-11T14:30:00+00:00,30.12,0.00017,,open
 20261211041327-283,2026-12-11T01:52:28+00:00,新聞: 中國政策,China policy meeting,高盛：中央經濟工作會議強調防風險資本市場與房地產排序雙升(09:47) - 20261211 - 即時財經新聞 - 明報財經網,^HSI,0,2026-12-11T01:53:00+00:00,21940.8,0.00452,,open
-20261211041329-286,2026-12-11T00:21:47+00:00,新聞: 中國政策,China policy meeting,智通港股早知道 | 中央經濟工作會議：促進投資止跌回穩 寶濟藥業(02659)與復星曜泓達成合作協議 - Investing.com 香港 - 股市報價& 財經新聞,FXI,0,,,,,open
-20261211041329-286,2026-12-11T00:21:47+00:00,新聞: 中國政策,China policy meeting,智通港股早知道 | 中央經濟工作會議：促進投資止跌回穩 寶濟藥業(02659)與復星曜泓達成合作協議 - Investing.com 香港 - 股市報價& 財經新聞,ASHR,0,,,,,open
+20261211041329-286,2026-12-11T00:21:47+00:00,新聞: 中國政策,China policy meeting,智通港股早知道 | 中央經濟工作會議：促進投資止跌回穩 寶濟藥業(02659)與復星曜泓達成合作協議 - Investing.com 香港 - 股市報價& 財經新聞,FXI,0,2026-12-11T14:30:00+00:00,31.43,0.00016,,open
+20261211041329-286,2026-12-11T00:21:47+00:00,新聞: 中國政策,China policy meeting,智通港股早知道 | 中央經濟工作會議：促進投資止跌回穩 寶濟藥業(02659)與復星曜泓達成合作協議 - Investing.com 香港 - 股市報價& 財經新聞,ASHR,0,2026-12-11T14:30:00+00:00,30.12,0.00017,,open
 20261211041329-286,2026-12-11T00:21:47+00:00,新聞: 中國政策,China policy meeting,智通港股早知道 | 中央經濟工作會議：促進投資止跌回穩 寶濟藥業(02659)與復星曜泓達成合作協議 - Investing.com 香港 - 股市報價& 財經新聞,^HSI,0,2026-12-11T01:30:00+00:00,22047.5,0.00255,,open
-20261211041331-289,2026-12-11T03:12:11+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議深讀最新定調房地產：納入經濟轉型考量，以新供給激發新需求| 宏觀 - 鉅亨號,FXI,0,,,,,open
-20261211041331-289,2026-12-11T03:12:11+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議深讀最新定調房地產：納入經濟轉型考量，以新供給激發新需求| 宏觀 - 鉅亨號,ASHR,0,,,,,open
-20261211041331-289,2026-12-11T03:12:11+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議深讀最新定調房地產：納入經濟轉型考量，以新供給激發新需求| 宏觀 - 鉅亨號,^HSI,0,2026-12-11T03:13:00+00:00,22050.8,,,open
-20261211041332-292,2026-12-11T01:40:29+00:00,新聞: 中國政策,China policy meeting,雙主軸出爐！中國中央經濟工作會議定調2027：擴內需+穩就業優先 房地產轉型新模式登場 - 鉅亨網,FXI,0,,,,,open
-20261211041332-292,2026-12-11T01:40:29+00:00,新聞: 中國政策,China policy meeting,雙主軸出爐！中國中央經濟工作會議定調2027：擴內需+穩就業優先 房地產轉型新模式登場 - 鉅亨網,ASHR,0,,,,,open
+20261211041331-289,2026-12-11T03:12:11+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議深讀最新定調房地產：納入經濟轉型考量，以新供給激發新需求| 宏觀 - 鉅亨號,FXI,0,2026-12-11T14:30:00+00:00,31.43,0.00016,,open
+20261211041331-289,2026-12-11T03:12:11+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議深讀最新定調房地產：納入經濟轉型考量，以新供給激發新需求| 宏觀 - 鉅亨號,ASHR,0,2026-12-11T14:30:00+00:00,30.12,0.00017,,open
+20261211041331-289,2026-12-11T03:12:11+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議深讀最新定調房地產：納入經濟轉型考量，以新供給激發新需求| 宏觀 - 鉅亨號,^HSI,0,2026-12-11T03:13:00+00:00,22050.8,0.00622,,open
+20261211041332-292,2026-12-11T01:40:29+00:00,新聞: 中國政策,China policy meeting,雙主軸出爐！中國中央經濟工作會議定調2027：擴內需+穩就業優先 房地產轉型新模式登場 - 鉅亨網,FXI,0,2026-12-11T14:30:00+00:00,31.43,0.00016,,open
+20261211041332-292,2026-12-11T01:40:29+00:00,新聞: 中國政策,China policy meeting,雙主軸出爐！中國中央經濟工作會議定調2027：擴內需+穩就業優先 房地產轉型新模式登場 - 鉅亨網,ASHR,0,2026-12-11T14:30:00+00:00,30.12,0.00017,,open
 20261211041332-292,2026-12-11T01:40:29+00:00,新聞: 中國政策,China policy meeting,雙主軸出爐！中國中央經濟工作會議定調2027：擴內需+穩就業優先 房地產轉型新模式登場 - 鉅亨網,^HSI,0,2026-12-11T01:41:00+00:00,21920.3,0.00783,,open
+20261211211718-295,2026-12-11T20:26:29+00:00,新聞: 中國政策,China easing / stimulus,解讀中央經濟工作會議/中金：將由總量刺激轉向結構優化與提質增效 擴內需政策陸續有來 激發消費潛力 - 大公文匯網,FXI,1,2026-12-11T20:27:00+00:00,31.465,,,open
+20261211211718-295,2026-12-11T20:26:29+00:00,新聞: 中國政策,China easing / stimulus,解讀中央經濟工作會議/中金：將由總量刺激轉向結構優化與提質增效 擴內需政策陸續有來 激發消費潛力 - 大公文匯網,ASHR,1,2026-12-11T20:27:00+00:00,30.095,,,open
+20261211211718-295,2026-12-11T20:26:29+00:00,新聞: 中國政策,China easing / stimulus,解讀中央經濟工作會議/中金：將由總量刺激轉向結構優化與提質增效 擴內需政策陸續有來 激發消費潛力 - 大公文匯網,^HSI,1,,,,,open
+20261211211720-298,2026-12-11T18:41:56+00:00,News: Big tech earnings,Chips / export controls,"CNA938 Rewind - Market Brief (18/11): Nvidia beats earnings expectations, but can it revive confidence as Wall Street slides? - CNA",NVDA,1,2026-12-11T18:42:00+00:00,128.135,0.00339,,open
+20261211211720-298,2026-12-11T18:41:56+00:00,News: Big tech earnings,Chips / export controls,"CNA938 Rewind - Market Brief (18/11): Nvidia beats earnings expectations, but can it revive confidence as Wall Street slides? - CNA",QQQ,1,2026-12-11T18:42:00+00:00,643.665,-0.00274,,open
+20261211211722-300,2026-12-11T16:04:10+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議房地產表述改列轉型發展 提出控增量去庫存 - 觀點網,FXI,0,2026-12-11T16:05:00+00:00,31.49,0.00206,,open
+20261211211722-300,2026-12-11T16:04:10+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議房地產表述改列轉型發展 提出控增量去庫存 - 觀點網,ASHR,0,2026-12-11T16:05:00+00:00,30.135,0.00149,,open
+20261211211722-300,2026-12-11T16:04:10+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議房地產表述改列轉型發展 提出控增量去庫存 - 觀點網,^HSI,0,,,,,open
+20261211211723-303,2026-12-11T17:35:00+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Agreement Amid Trump’s Tariffs - Newsweek,SPY,1,2026-12-11T17:35:00+00:00,708.86,0.00143,,open
+20261211211723-303,2026-12-11T17:35:00+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Agreement Amid Trump’s Tariffs - Newsweek,QQQ,1,2026-12-11T17:35:00+00:00,642.58,0.00202,,open
+20261211211723-303,2026-12-11T17:35:00+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Agreement Amid Trump’s Tariffs - Newsweek,FXI,1,2026-12-11T17:35:00+00:00,31.5299,0.00064,,open
+20261211211723-303,2026-12-11T17:35:00+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Agreement Amid Trump’s Tariffs - Newsweek,ASHR,1,2026-12-11T17:35:00+00:00,30.16,0.00066,,open
+20261211211723-303,2026-12-11T17:35:00+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Agreement Amid Trump’s Tariffs - Newsweek,^HSI,1,,,,,open
+20261211211725-308,2026-12-11T18:05:57+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Deal Amid Trump Tariffs - Periskopi,SPY,1,2026-12-11T18:06:00+00:00,709.41,-0.00128,,open
+20261211211725-308,2026-12-11T18:05:57+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Deal Amid Trump Tariffs - Periskopi,QQQ,1,2026-12-11T18:06:00+00:00,643.385,-0.00192,,open
+20261211211725-308,2026-12-11T18:05:57+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Deal Amid Trump Tariffs - Periskopi,FXI,1,2026-12-11T18:06:00+00:00,31.535,-0.00047,,open
+20261211211725-308,2026-12-11T18:05:57+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Deal Amid Trump Tariffs - Periskopi,ASHR,1,2026-12-11T18:06:00+00:00,30.175,-0.00050,,open
+20261211211725-308,2026-12-11T18:05:57+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Deal Amid Trump Tariffs - Periskopi,^HSI,1,,,,,open
+20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,SPY,-1,2026-12-11T15:44:00+00:00,706.49,0.00435,,open
+20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,QQQ,-1,2026-12-11T15:44:00+00:00,637.8,0.00738,,open
+20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,BTC-USD,-1,2026-12-11T15:44:00+00:00,46326.2,0.00539,,open
+20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,ETH-USD,-1,2026-12-11T15:44:00+00:00,1430.19,0.00609,,open
