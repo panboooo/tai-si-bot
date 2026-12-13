@@ -314,8 +314,8 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261211211725-308,2026-12-11T18:05:57+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Deal Amid Trump Tariffs - Periskopi,^HSI,1,,,,,open
 20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,SPY,-1,2026-12-11T15:44:00+00:00,706.49,0.00435,,open
 20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,QQQ,-1,2026-12-11T15:44:00+00:00,637.8,0.00738,,open
-20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,BTC-USD,-1,2026-12-11T15:44:00+00:00,46326.2,0.00539,,open
-20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,ETH-USD,-1,2026-12-11T15:44:00+00:00,1430.19,0.00609,,open
+20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,BTC-USD,-1,2026-12-11T15:44:00+00:00,46326.2,0.00539,0.03799,done
+20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,ETH-USD,-1,2026-12-11T15:44:00+00:00,1430.19,0.00609,0.02921,done
 20261212112303-317,2026-12-12T08:29:54+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議定調樓市 房地產納入經濟轉型框架 - 觀點網,FXI,0,,,,,open
 20261212112303-317,2026-12-12T08:29:54+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議定調樓市 房地產納入經濟轉型框架 - 觀點網,ASHR,0,,,,,open
 20261212112303-317,2026-12-12T08:29:54+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議定調樓市 房地產納入經濟轉型框架 - 觀點網,^HSI,0,,,,,open
@@ -327,3 +327,31 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261212112307-323,2026-12-12T10:12:30+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議重點部署！“萬億級”機會，來了→ - 風火輪傳媒有限公司,^HSI,0,,,,,open
 20261212112309-326,2026-12-12T08:00:00+00:00,News: Big tech earnings,Chips / export controls,"Key facts: NVIDIA Posts $115.8B Revenue; StoneX, Peers Cut Targets - TradingView",NVDA,0,,,,,open
 20261212112309-326,2026-12-12T08:00:00+00:00,News: Big tech earnings,Chips / export controls,"Key facts: NVIDIA Posts $115.8B Revenue; StoneX, Peers Cut Targets - TradingView",QQQ,0,,,,,open
+20261213031038-328,2026-12-13T00:15:02+00:00,新聞: 中國政策,China easing / stimulus,中國銀河證券解讀中央經濟工作會議：寬貨幣疊加穩財政 關注降準降息節奏 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞,FXI,1,,,,,open
+20261213031038-328,2026-12-13T00:15:02+00:00,新聞: 中國政策,China easing / stimulus,中國銀河證券解讀中央經濟工作會議：寬貨幣疊加穩財政 關注降準降息節奏 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞,ASHR,1,,,,,open
+20261213031038-328,2026-12-13T00:15:02+00:00,新聞: 中國政策,China easing / stimulus,中國銀河證券解讀中央經濟工作會議：寬貨幣疊加穩財政 關注降準降息節奏 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞,^HSI,1,,,,,open
+20261213031040-331,2026-12-13T01:53:10+00:00,News: Trump tariffs,Tariffs (relief),"Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",SPY,1,,,,,open
+20261213031040-331,2026-12-13T01:53:10+00:00,News: Trump tariffs,Tariffs (relief),"Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",QQQ,1,,,,,open
+20261213031040-331,2026-12-13T01:53:10+00:00,News: Trump tariffs,Tariffs (relief),"Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",FXI,1,,,,,open
+20261213031040-331,2026-12-13T01:53:10+00:00,News: Trump tariffs,Tariffs (relief),"Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",ASHR,1,,,,,open
+20261213031040-331,2026-12-13T01:53:10+00:00,News: Trump tariffs,Tariffs (relief),"Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",^HSI,1,,,,,open
+20261213031042-336,2026-12-12T22:53:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India announce trade deal to reduce or eliminate nearly all tariffs - CBS News",SPY,1,,,,,open
+20261213031042-336,2026-12-12T22:53:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India announce trade deal to reduce or eliminate nearly all tariffs - CBS News",QQQ,1,,,,,open
+20261213031042-336,2026-12-12T22:53:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India announce trade deal to reduce or eliminate nearly all tariffs - CBS News",FXI,1,,,,,open
+20261213031042-336,2026-12-12T22:53:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India announce trade deal to reduce or eliminate nearly all tariffs - CBS News",ASHR,1,,,,,open
+20261213031042-336,2026-12-12T22:53:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India announce trade deal to reduce or eliminate nearly all tariffs - CBS News",^HSI,1,,,,,open
+20261213031044-341,2026-12-13T02:26:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada clinches India trade deal with farm tariff concessions, investment pledges - The Business Times",SPY,1,,,,,open
+20261213031044-341,2026-12-13T02:26:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada clinches India trade deal with farm tariff concessions, investment pledges - The Business Times",QQQ,1,,,,,open
+20261213031044-341,2026-12-13T02:26:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada clinches India trade deal with farm tariff concessions, investment pledges - The Business Times",FXI,1,,,,,open
+20261213031044-341,2026-12-13T02:26:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada clinches India trade deal with farm tariff concessions, investment pledges - The Business Times",ASHR,1,,,,,open
+20261213031044-341,2026-12-13T02:26:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada clinches India trade deal with farm tariff concessions, investment pledges - The Business Times",^HSI,1,,,,,open
+20261213031045-346,2026-12-12T22:56:00+00:00,News: Trump tariffs,Tariffs (relief),Canada agrees to strengthening trade deal with India amid tariff battle with Trump admin. - TAG24 NEWS USA INC,SPY,1,,,,,open
+20261213031045-346,2026-12-12T22:56:00+00:00,News: Trump tariffs,Tariffs (relief),Canada agrees to strengthening trade deal with India amid tariff battle with Trump admin. - TAG24 NEWS USA INC,QQQ,1,,,,,open
+20261213031045-346,2026-12-12T22:56:00+00:00,News: Trump tariffs,Tariffs (relief),Canada agrees to strengthening trade deal with India amid tariff battle with Trump admin. - TAG24 NEWS USA INC,FXI,1,,,,,open
+20261213031045-346,2026-12-12T22:56:00+00:00,News: Trump tariffs,Tariffs (relief),Canada agrees to strengthening trade deal with India amid tariff battle with Trump admin. - TAG24 NEWS USA INC,ASHR,1,,,,,open
+20261213031045-346,2026-12-12T22:56:00+00:00,News: Trump tariffs,Tariffs (relief),Canada agrees to strengthening trade deal with India amid tariff battle with Trump admin. - TAG24 NEWS USA INC,^HSI,1,,,,,open
+20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",SPY,1,,,,,open
+20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",QQQ,1,,,,,open
+20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",FXI,1,,,,,open
+20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",ASHR,1,,,,,open
+20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",^HSI,1,,,,,open
