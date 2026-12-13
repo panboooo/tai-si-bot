@@ -355,3 +355,24 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",FXI,1,,,,,open
 20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",ASHR,1,,,,,open
 20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",^HSI,1,,,,,open
+20261213181645-356,2026-12-13T17:55:37+00:00,News: Big tech earnings,Chips / export controls,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays - TIKR.com",NVDA,0,,,,,open
+20261213181645-356,2026-12-13T17:55:37+00:00,News: Big tech earnings,Chips / export controls,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays - TIKR.com",QQQ,0,,,,,open
+20261213181645-356,2026-12-13T17:55:37+00:00,News: Big tech earnings,Chips / export controls,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays - TIKR.com",MSFT,0,,,,,open
+20261213181648-359,2026-12-13T14:57:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",SPY,1,,,,,open
+20261213181648-359,2026-12-13T14:57:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",QQQ,1,,,,,open
+20261213181648-359,2026-12-13T14:57:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",FXI,1,,,,,open
+20261213181648-359,2026-12-13T14:57:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",ASHR,1,,,,,open
+20261213181648-359,2026-12-13T14:57:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",^HSI,1,,,,,open
+20261213181650-364,2026-12-13T14:03:58+00:00,News: Fed / rates,Fed hike / hawkish,Trump accuses the Fed of trying to 'kill' the US economy after it hikes rates to 4.25% — signals more increases ahead - MoneyWise.com,SPY,-1,,,,,open
+20261213181650-364,2026-12-13T14:03:58+00:00,News: Fed / rates,Fed hike / hawkish,Trump accuses the Fed of trying to 'kill' the US economy after it hikes rates to 4.25% — signals more increases ahead - MoneyWise.com,QQQ,-1,,,,,open
+20261213181650-364,2026-12-13T14:03:58+00:00,News: Fed / rates,Fed hike / hawkish,Trump accuses the Fed of trying to 'kill' the US economy after it hikes rates to 4.25% — signals more increases ahead - MoneyWise.com,BTC-USD,-1,2026-12-13T14:04:00+00:00,47812.7,0.00255,,open
+20261213181650-364,2026-12-13T14:03:58+00:00,News: Fed / rates,Fed hike / hawkish,Trump accuses the Fed of trying to 'kill' the US economy after it hikes rates to 4.25% — signals more increases ahead - MoneyWise.com,ETH-USD,-1,2026-12-13T14:04:00+00:00,1480.27,0.00118,,open
+20261213181651-368,2026-12-13T15:34:03+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議部署2027 年經濟工作強調防範風險 - 巴士的報,FXI,0,,,,,open
+20261213181651-368,2026-12-13T15:34:03+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議部署2027 年經濟工作強調防範風險 - 巴士的報,ASHR,0,,,,,open
+20261213181651-368,2026-12-13T15:34:03+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議部署2027 年經濟工作強調防範風險 - 巴士的報,^HSI,0,,,,,open
+20261213181653-371,2026-12-13T14:55:00+00:00,新聞: 中國政策,China policy meeting,中國中央經濟工作會議定調2027年，滬市公司密集部署新一年經營布局 - BigGo 財經,FXI,0,,,,,open
+20261213181653-371,2026-12-13T14:55:00+00:00,新聞: 中國政策,China policy meeting,中國中央經濟工作會議定調2027年，滬市公司密集部署新一年經營布局 - BigGo 財經,ASHR,0,,,,,open
+20261213181653-371,2026-12-13T14:55:00+00:00,新聞: 中國政策,China policy meeting,中國中央經濟工作會議定調2027年，滬市公司密集部署新一年經營布局 - BigGo 財經,^HSI,0,,,,,open
+20261213181655-374,2026-12-13T12:45:08+00:00,新聞: 中國政策,China policy meeting,華福證券陳興：中央經濟工作會議六大信號，擴內需與穩就業並重 - 富途牛牛,FXI,0,,,,,open
+20261213181655-374,2026-12-13T12:45:08+00:00,新聞: 中國政策,China policy meeting,華福證券陳興：中央經濟工作會議六大信號，擴內需與穩就業並重 - 富途牛牛,ASHR,0,,,,,open
+20261213181655-374,2026-12-13T12:45:08+00:00,新聞: 中國政策,China policy meeting,華福證券陳興：中央經濟工作會議六大信號，擴內需與穩就業並重 - 富途牛牛,^HSI,0,,,,,open
