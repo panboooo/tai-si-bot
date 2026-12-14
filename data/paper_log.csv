@@ -254,7 +254,7 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261209221936-249,2026-12-09T19:21:36+00:00,News: Geopolitics,Geopolitics escalation,U.S. Pacific Commander Warns China's Taiwan Invasion Confidence Grows - 조선일보,GC=F,0,2026-12-09T19:22:00+00:00,3760.5,0.00601,-0.00816,done
 20261210104107-253,2026-12-10T10:27:06+00:00,新聞: 中國政策,China easing / stimulus,中國在中央經濟工作會議上釋放進一步貨幣寬鬆信號 - FXStreet,FXI,1,2026-12-10T14:30:00+00:00,31.265,-0.00592,0.00528,done
 20261210104107-253,2026-12-10T10:27:06+00:00,新聞: 中國政策,China easing / stimulus,中國在中央經濟工作會議上釋放進一步貨幣寬鬆信號 - FXStreet,ASHR,1,2026-12-10T14:30:00+00:00,30.185,-0.00348,-0.00215,done
-20261210104107-253,2026-12-10T10:27:06+00:00,新聞: 中國政策,China easing / stimulus,中國在中央經濟工作會議上釋放進一步貨幣寬鬆信號 - FXStreet,^HSI,1,2026-12-11T01:30:00+00:00,22047.5,0.00255,,open
+20261210104107-253,2026-12-10T10:27:06+00:00,新聞: 中國政策,China easing / stimulus,中國在中央經濟工作會議上釋放進一步貨幣寬鬆信號 - FXStreet,^HSI,1,2026-12-11T01:30:00+00:00,22047.5,0.00255,0.01289,done
 20261210104110-256,2026-12-10T05:32:26+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Report Will Test Expectations for 2027 Fed Hikes - www.tokenpost.com,SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,-0.02185,done
 20261210104110-256,2026-12-10T05:32:26+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Report Will Test Expectations for 2027 Fed Hikes - www.tokenpost.com,QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,-0.02256,done
 20261210104110-256,2026-12-10T05:32:26+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Report Will Test Expectations for 2027 Fed Hikes - www.tokenpost.com,BTC-USD,-1,2026-12-10T05:33:00+00:00,48586.8,0.00199,-0.03953,done
@@ -271,7 +271,7 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,-0.02256,done
 20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,BTC-USD,-1,2026-12-10T08:52:00+00:00,47658.1,0.00159,-0.02373,done
 20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,ETH-USD,-1,2026-12-10T08:52:00+00:00,1456.43,0.00226,-0.01105,done
-20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,^HSI,-1,2026-12-11T01:30:00+00:00,22047.5,0.00255,,open
+20261210104115-268,2026-12-10T08:51:11+00:00,新聞: 香港市場,Fed hike / hawkish,股市直播室(10/12/2026) 美聯儲加息後港股缺乏方向、內需股跑出，本港發鈔銀行僅加P息0.125厘、地產股向好 - i-CABLE,^HSI,-1,2026-12-11T01:30:00+00:00,22047.5,0.00255,0.01289,done
 20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,SPY,-1,2026-12-10T14:30:00+00:00,719.92,-0.00910,-0.02185,done
 20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,QQQ,-1,2026-12-10T14:30:00+00:00,649.52,-0.00967,-0.02256,done
 20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,BTC-USD,-1,2026-12-10T06:23:00+00:00,48730.9,-0.00477,-0.04464,done
@@ -279,82 +279,82 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261210104116-273,2026-12-10T06:22:22+00:00,新聞: 香港市場,Fed hike / hawkish,香港金管局上調關鍵利率 跟隨美聯儲加息 - 風火輪傳媒有限公司,^HSI,-1,2026-12-10T06:23:00+00:00,22467.8,0.00053,-0.01001,done
 20261211041324-278,2026-12-11T03:59:28+00:00,新聞: 中國政策,China easing / stimulus,中國貨幣市場：資金面仍穩健，中央經濟工作會議再提降準降息夯實寬鬆預期 - TradingView,FXI,1,2026-12-11T14:30:00+00:00,31.43,0.00016,,open
 20261211041324-278,2026-12-11T03:59:28+00:00,新聞: 中國政策,China easing / stimulus,中國貨幣市場：資金面仍穩健，中央經濟工作會議再提降準降息夯實寬鬆預期 - TradingView,ASHR,1,2026-12-11T14:30:00+00:00,30.12,0.00017,,open
-20261211041324-278,2026-12-11T03:59:28+00:00,新聞: 中國政策,China easing / stimulus,中國貨幣市場：資金面仍穩健，中央經濟工作會議再提降準降息夯實寬鬆預期 - TradingView,^HSI,1,2026-12-11T04:00:00+00:00,22190.4,-0.00011,,open
+20261211041324-278,2026-12-11T03:59:28+00:00,新聞: 中國政策,China easing / stimulus,中國貨幣市場：資金面仍穩健，中央經濟工作會議再提降準降息夯實寬鬆預期 - TradingView,^HSI,1,2026-12-11T04:00:00+00:00,22190.4,-0.00011,0.00637,done
 20261211041326-281,2026-12-11T03:54:14+00:00,News: Big tech earnings,Chips / export controls,"Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver? - TIKR.com",NVDA,1,2026-12-11T14:30:00+00:00,125.72,-0.00390,,open
 20261211041326-281,2026-12-11T03:54:14+00:00,News: Big tech earnings,Chips / export controls,"Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver? - TIKR.com",QQQ,1,2026-12-11T14:30:00+00:00,634.87,0.00591,,open
 20261211041327-283,2026-12-11T01:52:28+00:00,新聞: 中國政策,China policy meeting,高盛：中央經濟工作會議強調防風險資本市場與房地產排序雙升(09:47) - 20261211 - 即時財經新聞 - 明報財經網,FXI,0,2026-12-11T14:30:00+00:00,31.43,0.00016,,open
 20261211041327-283,2026-12-11T01:52:28+00:00,新聞: 中國政策,China policy meeting,高盛：中央經濟工作會議強調防風險資本市場與房地產排序雙升(09:47) - 20261211 - 即時財經新聞 - 明報財經網,ASHR,0,2026-12-11T14:30:00+00:00,30.12,0.00017,,open
-20261211041327-283,2026-12-11T01:52:28+00:00,新聞: 中國政策,China policy meeting,高盛：中央經濟工作會議強調防風險資本市場與房地產排序雙升(09:47) - 20261211 - 即時財經新聞 - 明報財經網,^HSI,0,2026-12-11T01:53:00+00:00,21940.8,0.00452,,open
+20261211041327-283,2026-12-11T01:52:28+00:00,新聞: 中國政策,China policy meeting,高盛：中央經濟工作會議強調防風險資本市場與房地產排序雙升(09:47) - 20261211 - 即時財經新聞 - 明報財經網,^HSI,0,2026-12-11T01:53:00+00:00,21940.8,0.00452,0.01782,done
 20261211041329-286,2026-12-11T00:21:47+00:00,新聞: 中國政策,China policy meeting,智通港股早知道 | 中央經濟工作會議：促進投資止跌回穩 寶濟藥業(02659)與復星曜泓達成合作協議 - Investing.com 香港 - 股市報價& 財經新聞,FXI,0,2026-12-11T14:30:00+00:00,31.43,0.00016,,open
 20261211041329-286,2026-12-11T00:21:47+00:00,新聞: 中國政策,China policy meeting,智通港股早知道 | 中央經濟工作會議：促進投資止跌回穩 寶濟藥業(02659)與復星曜泓達成合作協議 - Investing.com 香港 - 股市報價& 財經新聞,ASHR,0,2026-12-11T14:30:00+00:00,30.12,0.00017,,open
-20261211041329-286,2026-12-11T00:21:47+00:00,新聞: 中國政策,China policy meeting,智通港股早知道 | 中央經濟工作會議：促進投資止跌回穩 寶濟藥業(02659)與復星曜泓達成合作協議 - Investing.com 香港 - 股市報價& 財經新聞,^HSI,0,2026-12-11T01:30:00+00:00,22047.5,0.00255,,open
+20261211041329-286,2026-12-11T00:21:47+00:00,新聞: 中國政策,China policy meeting,智通港股早知道 | 中央經濟工作會議：促進投資止跌回穩 寶濟藥業(02659)與復星曜泓達成合作協議 - Investing.com 香港 - 股市報價& 財經新聞,^HSI,0,2026-12-11T01:30:00+00:00,22047.5,0.00255,0.01289,done
 20261211041331-289,2026-12-11T03:12:11+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議深讀最新定調房地產：納入經濟轉型考量，以新供給激發新需求| 宏觀 - 鉅亨號,FXI,0,2026-12-11T14:30:00+00:00,31.43,0.00016,,open
 20261211041331-289,2026-12-11T03:12:11+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議深讀最新定調房地產：納入經濟轉型考量，以新供給激發新需求| 宏觀 - 鉅亨號,ASHR,0,2026-12-11T14:30:00+00:00,30.12,0.00017,,open
-20261211041331-289,2026-12-11T03:12:11+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議深讀最新定調房地產：納入經濟轉型考量，以新供給激發新需求| 宏觀 - 鉅亨號,^HSI,0,2026-12-11T03:13:00+00:00,22050.8,0.00622,,open
+20261211041331-289,2026-12-11T03:12:11+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議深讀最新定調房地產：納入經濟轉型考量，以新供給激發新需求| 宏觀 - 鉅亨號,^HSI,0,2026-12-11T03:13:00+00:00,22050.8,0.00622,0.01274,done
 20261211041332-292,2026-12-11T01:40:29+00:00,新聞: 中國政策,China policy meeting,雙主軸出爐！中國中央經濟工作會議定調2027：擴內需+穩就業優先 房地產轉型新模式登場 - 鉅亨網,FXI,0,2026-12-11T14:30:00+00:00,31.43,0.00016,,open
 20261211041332-292,2026-12-11T01:40:29+00:00,新聞: 中國政策,China policy meeting,雙主軸出爐！中國中央經濟工作會議定調2027：擴內需+穩就業優先 房地產轉型新模式登場 - 鉅亨網,ASHR,0,2026-12-11T14:30:00+00:00,30.12,0.00017,,open
-20261211041332-292,2026-12-11T01:40:29+00:00,新聞: 中國政策,China policy meeting,雙主軸出爐！中國中央經濟工作會議定調2027：擴內需+穩就業優先 房地產轉型新模式登場 - 鉅亨網,^HSI,0,2026-12-11T01:41:00+00:00,21920.3,0.00783,,open
+20261211041332-292,2026-12-11T01:40:29+00:00,新聞: 中國政策,China policy meeting,雙主軸出爐！中國中央經濟工作會議定調2027：擴內需+穩就業優先 房地產轉型新模式登場 - 鉅亨網,^HSI,0,2026-12-11T01:41:00+00:00,21920.3,0.00783,0.01877,done
 20261211211718-295,2026-12-11T20:26:29+00:00,新聞: 中國政策,China easing / stimulus,解讀中央經濟工作會議/中金：將由總量刺激轉向結構優化與提質增效 擴內需政策陸續有來 激發消費潛力 - 大公文匯網,FXI,1,2026-12-11T20:27:00+00:00,31.465,,,open
 20261211211718-295,2026-12-11T20:26:29+00:00,新聞: 中國政策,China easing / stimulus,解讀中央經濟工作會議/中金：將由總量刺激轉向結構優化與提質增效 擴內需政策陸續有來 激發消費潛力 - 大公文匯網,ASHR,1,2026-12-11T20:27:00+00:00,30.095,,,open
-20261211211718-295,2026-12-11T20:26:29+00:00,新聞: 中國政策,China easing / stimulus,解讀中央經濟工作會議/中金：將由總量刺激轉向結構優化與提質增效 擴內需政策陸續有來 激發消費潛力 - 大公文匯網,^HSI,1,,,,,open
+20261211211718-295,2026-12-11T20:26:29+00:00,新聞: 中國政策,China easing / stimulus,解讀中央經濟工作會議/中金：將由總量刺激轉向結構優化與提質增效 擴內需政策陸續有來 激發消費潛力 - 大公文匯網,^HSI,1,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261211211720-298,2026-12-11T18:41:56+00:00,News: Big tech earnings,Chips / export controls,"CNA938 Rewind - Market Brief (18/11): Nvidia beats earnings expectations, but can it revive confidence as Wall Street slides? - CNA",NVDA,1,2026-12-11T18:42:00+00:00,128.135,0.00339,,open
 20261211211720-298,2026-12-11T18:41:56+00:00,News: Big tech earnings,Chips / export controls,"CNA938 Rewind - Market Brief (18/11): Nvidia beats earnings expectations, but can it revive confidence as Wall Street slides? - CNA",QQQ,1,2026-12-11T18:42:00+00:00,643.665,-0.00274,,open
 20261211211722-300,2026-12-11T16:04:10+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議房地產表述改列轉型發展 提出控增量去庫存 - 觀點網,FXI,0,2026-12-11T16:05:00+00:00,31.49,0.00206,,open
 20261211211722-300,2026-12-11T16:04:10+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議房地產表述改列轉型發展 提出控增量去庫存 - 觀點網,ASHR,0,2026-12-11T16:05:00+00:00,30.135,0.00149,,open
-20261211211722-300,2026-12-11T16:04:10+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議房地產表述改列轉型發展 提出控增量去庫存 - 觀點網,^HSI,0,,,,,open
+20261211211722-300,2026-12-11T16:04:10+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議房地產表述改列轉型發展 提出控增量去庫存 - 觀點網,^HSI,0,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261211211723-303,2026-12-11T17:35:00+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Agreement Amid Trump’s Tariffs - Newsweek,SPY,1,2026-12-11T17:35:00+00:00,708.86,0.00143,,open
 20261211211723-303,2026-12-11T17:35:00+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Agreement Amid Trump’s Tariffs - Newsweek,QQQ,1,2026-12-11T17:35:00+00:00,642.58,0.00202,,open
 20261211211723-303,2026-12-11T17:35:00+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Agreement Amid Trump’s Tariffs - Newsweek,FXI,1,2026-12-11T17:35:00+00:00,31.5299,0.00064,,open
 20261211211723-303,2026-12-11T17:35:00+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Agreement Amid Trump’s Tariffs - Newsweek,ASHR,1,2026-12-11T17:35:00+00:00,30.16,0.00066,,open
-20261211211723-303,2026-12-11T17:35:00+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Agreement Amid Trump’s Tariffs - Newsweek,^HSI,1,,,,,open
+20261211211723-303,2026-12-11T17:35:00+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Agreement Amid Trump’s Tariffs - Newsweek,^HSI,1,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261211211725-308,2026-12-11T18:05:57+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Deal Amid Trump Tariffs - Periskopi,SPY,1,2026-12-11T18:06:00+00:00,709.41,-0.00128,,open
 20261211211725-308,2026-12-11T18:05:57+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Deal Amid Trump Tariffs - Periskopi,QQQ,1,2026-12-11T18:06:00+00:00,643.385,-0.00192,,open
 20261211211725-308,2026-12-11T18:05:57+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Deal Amid Trump Tariffs - Periskopi,FXI,1,2026-12-11T18:06:00+00:00,31.535,-0.00047,,open
 20261211211725-308,2026-12-11T18:05:57+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Deal Amid Trump Tariffs - Periskopi,ASHR,1,2026-12-11T18:06:00+00:00,30.175,-0.00050,,open
-20261211211725-308,2026-12-11T18:05:57+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Deal Amid Trump Tariffs - Periskopi,^HSI,1,,,,,open
+20261211211725-308,2026-12-11T18:05:57+00:00,News: Trump tariffs,Tariffs (relief),India and Canada Hope to Strike a New Trade Deal Amid Trump Tariffs - Periskopi,^HSI,1,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,SPY,-1,2026-12-11T15:44:00+00:00,706.49,0.00435,,open
 20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,QQQ,-1,2026-12-11T15:44:00+00:00,637.8,0.00738,,open
 20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,BTC-USD,-1,2026-12-11T15:44:00+00:00,46326.2,0.00539,0.03799,done
 20261211211727-313,2026-12-11T15:44:00+00:00,News: Fed / rates,Fed hike / hawkish,3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - TradingView,ETH-USD,-1,2026-12-11T15:44:00+00:00,1430.19,0.00609,0.02921,done
 20261212112303-317,2026-12-12T08:29:54+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議定調樓市 房地產納入經濟轉型框架 - 觀點網,FXI,0,,,,,open
 20261212112303-317,2026-12-12T08:29:54+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議定調樓市 房地產納入經濟轉型框架 - 觀點網,ASHR,0,,,,,open
-20261212112303-317,2026-12-12T08:29:54+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議定調樓市 房地產納入經濟轉型框架 - 觀點網,^HSI,0,,,,,open
+20261212112303-317,2026-12-12T08:29:54+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議定調樓市 房地產納入經濟轉型框架 - 觀點網,^HSI,0,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261212112305-320,2026-12-12T06:27:52+00:00,新聞: 中國政策,China policy meeting,焦點訪談｜把握好六個重大問題 中央經濟工作會議釋放重磅政策信號 - 央视网,FXI,0,,,,,open
 20261212112305-320,2026-12-12T06:27:52+00:00,新聞: 中國政策,China policy meeting,焦點訪談｜把握好六個重大問題 中央經濟工作會議釋放重磅政策信號 - 央视网,ASHR,0,,,,,open
-20261212112305-320,2026-12-12T06:27:52+00:00,新聞: 中國政策,China policy meeting,焦點訪談｜把握好六個重大問題 中央經濟工作會議釋放重磅政策信號 - 央视网,^HSI,0,,,,,open
+20261212112305-320,2026-12-12T06:27:52+00:00,新聞: 中國政策,China policy meeting,焦點訪談｜把握好六個重大問題 中央經濟工作會議釋放重磅政策信號 - 央视网,^HSI,0,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261212112307-323,2026-12-12T10:12:30+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議重點部署！“萬億級”機會，來了→ - 風火輪傳媒有限公司,FXI,0,,,,,open
 20261212112307-323,2026-12-12T10:12:30+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議重點部署！“萬億級”機會，來了→ - 風火輪傳媒有限公司,ASHR,0,,,,,open
-20261212112307-323,2026-12-12T10:12:30+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議重點部署！“萬億級”機會，來了→ - 風火輪傳媒有限公司,^HSI,0,,,,,open
+20261212112307-323,2026-12-12T10:12:30+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議重點部署！“萬億級”機會，來了→ - 風火輪傳媒有限公司,^HSI,0,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261212112309-326,2026-12-12T08:00:00+00:00,News: Big tech earnings,Chips / export controls,"Key facts: NVIDIA Posts $115.8B Revenue; StoneX, Peers Cut Targets - TradingView",NVDA,0,,,,,open
 20261212112309-326,2026-12-12T08:00:00+00:00,News: Big tech earnings,Chips / export controls,"Key facts: NVIDIA Posts $115.8B Revenue; StoneX, Peers Cut Targets - TradingView",QQQ,0,,,,,open
 20261213031038-328,2026-12-13T00:15:02+00:00,新聞: 中國政策,China easing / stimulus,中國銀河證券解讀中央經濟工作會議：寬貨幣疊加穩財政 關注降準降息節奏 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞,FXI,1,,,,,open
 20261213031038-328,2026-12-13T00:15:02+00:00,新聞: 中國政策,China easing / stimulus,中國銀河證券解讀中央經濟工作會議：寬貨幣疊加穩財政 關注降準降息節奏 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞,ASHR,1,,,,,open
-20261213031038-328,2026-12-13T00:15:02+00:00,新聞: 中國政策,China easing / stimulus,中國銀河證券解讀中央經濟工作會議：寬貨幣疊加穩財政 關注降準降息節奏 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞,^HSI,1,,,,,open
+20261213031038-328,2026-12-13T00:15:02+00:00,新聞: 中國政策,China easing / stimulus,中國銀河證券解讀中央經濟工作會議：寬貨幣疊加穩財政 關注降準降息節奏 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞,^HSI,1,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261213031040-331,2026-12-13T01:53:10+00:00,News: Trump tariffs,Tariffs (relief),"Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",SPY,1,,,,,open
 20261213031040-331,2026-12-13T01:53:10+00:00,News: Trump tariffs,Tariffs (relief),"Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",QQQ,1,,,,,open
 20261213031040-331,2026-12-13T01:53:10+00:00,News: Trump tariffs,Tariffs (relief),"Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",FXI,1,,,,,open
 20261213031040-331,2026-12-13T01:53:10+00:00,News: Trump tariffs,Tariffs (relief),"Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",ASHR,1,,,,,open
-20261213031040-331,2026-12-13T01:53:10+00:00,News: Trump tariffs,Tariffs (relief),"Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",^HSI,1,,,,,open
+20261213031040-331,2026-12-13T01:53:10+00:00,News: Trump tariffs,Tariffs (relief),"Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",^HSI,1,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261213031042-336,2026-12-12T22:53:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India announce trade deal to reduce or eliminate nearly all tariffs - CBS News",SPY,1,,,,,open
 20261213031042-336,2026-12-12T22:53:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India announce trade deal to reduce or eliminate nearly all tariffs - CBS News",QQQ,1,,,,,open
 20261213031042-336,2026-12-12T22:53:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India announce trade deal to reduce or eliminate nearly all tariffs - CBS News",FXI,1,,,,,open
 20261213031042-336,2026-12-12T22:53:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India announce trade deal to reduce or eliminate nearly all tariffs - CBS News",ASHR,1,,,,,open
-20261213031042-336,2026-12-12T22:53:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India announce trade deal to reduce or eliminate nearly all tariffs - CBS News",^HSI,1,,,,,open
+20261213031042-336,2026-12-12T22:53:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India announce trade deal to reduce or eliminate nearly all tariffs - CBS News",^HSI,1,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261213031044-341,2026-12-13T02:26:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada clinches India trade deal with farm tariff concessions, investment pledges - The Business Times",SPY,1,,,,,open
 20261213031044-341,2026-12-13T02:26:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada clinches India trade deal with farm tariff concessions, investment pledges - The Business Times",QQQ,1,,,,,open
 20261213031044-341,2026-12-13T02:26:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada clinches India trade deal with farm tariff concessions, investment pledges - The Business Times",FXI,1,,,,,open
 20261213031044-341,2026-12-13T02:26:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada clinches India trade deal with farm tariff concessions, investment pledges - The Business Times",ASHR,1,,,,,open
-20261213031044-341,2026-12-13T02:26:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada clinches India trade deal with farm tariff concessions, investment pledges - The Business Times",^HSI,1,,,,,open
+20261213031044-341,2026-12-13T02:26:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada clinches India trade deal with farm tariff concessions, investment pledges - The Business Times",^HSI,1,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261213031045-346,2026-12-12T22:56:00+00:00,News: Trump tariffs,Tariffs (relief),Canada agrees to strengthening trade deal with India amid tariff battle with Trump admin. - TAG24 NEWS USA INC,SPY,1,,,,,open
 20261213031045-346,2026-12-12T22:56:00+00:00,News: Trump tariffs,Tariffs (relief),Canada agrees to strengthening trade deal with India amid tariff battle with Trump admin. - TAG24 NEWS USA INC,QQQ,1,,,,,open
 20261213031045-346,2026-12-12T22:56:00+00:00,News: Trump tariffs,Tariffs (relief),Canada agrees to strengthening trade deal with India amid tariff battle with Trump admin. - TAG24 NEWS USA INC,FXI,1,,,,,open
 20261213031045-346,2026-12-12T22:56:00+00:00,News: Trump tariffs,Tariffs (relief),Canada agrees to strengthening trade deal with India amid tariff battle with Trump admin. - TAG24 NEWS USA INC,ASHR,1,,,,,open
-20261213031045-346,2026-12-12T22:56:00+00:00,News: Trump tariffs,Tariffs (relief),Canada agrees to strengthening trade deal with India amid tariff battle with Trump admin. - TAG24 NEWS USA INC,^HSI,1,,,,,open
+20261213031045-346,2026-12-12T22:56:00+00:00,News: Trump tariffs,Tariffs (relief),Canada agrees to strengthening trade deal with India amid tariff battle with Trump admin. - TAG24 NEWS USA INC,^HSI,1,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",SPY,1,,,,,open
 20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",QQQ,1,,,,,open
 20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",FXI,1,,,,,open
 20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",ASHR,1,,,,,open
-20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",^HSI,1,,,,,open
+20261213031048-351,2026-12-13T00:19:08+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",^HSI,1,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261213181645-356,2026-12-13T17:55:37+00:00,News: Big tech earnings,Chips / export controls,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays - TIKR.com",NVDA,0,,,,,open
 20261213181645-356,2026-12-13T17:55:37+00:00,News: Big tech earnings,Chips / export controls,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays - TIKR.com",QQQ,0,,,,,open
 20261213181645-356,2026-12-13T17:55:37+00:00,News: Big tech earnings,Chips / export controls,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays - TIKR.com",MSFT,0,,,,,open
@@ -362,17 +362,39 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261213181648-359,2026-12-13T14:57:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",QQQ,1,,,,,open
 20261213181648-359,2026-12-13T14:57:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",FXI,1,,,,,open
 20261213181648-359,2026-12-13T14:57:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",ASHR,1,,,,,open
-20261213181648-359,2026-12-13T14:57:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",^HSI,1,,,,,open
+20261213181648-359,2026-12-13T14:57:00+00:00,News: Trump tariffs,Tariffs (relief),"Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",^HSI,1,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261213181650-364,2026-12-13T14:03:58+00:00,News: Fed / rates,Fed hike / hawkish,Trump accuses the Fed of trying to 'kill' the US economy after it hikes rates to 4.25% — signals more increases ahead - MoneyWise.com,SPY,-1,,,,,open
 20261213181650-364,2026-12-13T14:03:58+00:00,News: Fed / rates,Fed hike / hawkish,Trump accuses the Fed of trying to 'kill' the US economy after it hikes rates to 4.25% — signals more increases ahead - MoneyWise.com,QQQ,-1,,,,,open
 20261213181650-364,2026-12-13T14:03:58+00:00,News: Fed / rates,Fed hike / hawkish,Trump accuses the Fed of trying to 'kill' the US economy after it hikes rates to 4.25% — signals more increases ahead - MoneyWise.com,BTC-USD,-1,2026-12-13T14:04:00+00:00,47812.7,0.00255,,open
 20261213181650-364,2026-12-13T14:03:58+00:00,News: Fed / rates,Fed hike / hawkish,Trump accuses the Fed of trying to 'kill' the US economy after it hikes rates to 4.25% — signals more increases ahead - MoneyWise.com,ETH-USD,-1,2026-12-13T14:04:00+00:00,1480.27,0.00118,,open
 20261213181651-368,2026-12-13T15:34:03+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議部署2027 年經濟工作強調防範風險 - 巴士的報,FXI,0,,,,,open
 20261213181651-368,2026-12-13T15:34:03+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議部署2027 年經濟工作強調防範風險 - 巴士的報,ASHR,0,,,,,open
-20261213181651-368,2026-12-13T15:34:03+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議部署2027 年經濟工作強調防範風險 - 巴士的報,^HSI,0,,,,,open
+20261213181651-368,2026-12-13T15:34:03+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議部署2027 年經濟工作強調防範風險 - 巴士的報,^HSI,0,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261213181653-371,2026-12-13T14:55:00+00:00,新聞: 中國政策,China policy meeting,中國中央經濟工作會議定調2027年，滬市公司密集部署新一年經營布局 - BigGo 財經,FXI,0,,,,,open
 20261213181653-371,2026-12-13T14:55:00+00:00,新聞: 中國政策,China policy meeting,中國中央經濟工作會議定調2027年，滬市公司密集部署新一年經營布局 - BigGo 財經,ASHR,0,,,,,open
-20261213181653-371,2026-12-13T14:55:00+00:00,新聞: 中國政策,China policy meeting,中國中央經濟工作會議定調2027年，滬市公司密集部署新一年經營布局 - BigGo 財經,^HSI,0,,,,,open
+20261213181653-371,2026-12-13T14:55:00+00:00,新聞: 中國政策,China policy meeting,中國中央經濟工作會議定調2027年，滬市公司密集部署新一年經營布局 - BigGo 財經,^HSI,0,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
 20261213181655-374,2026-12-13T12:45:08+00:00,新聞: 中國政策,China policy meeting,華福證券陳興：中央經濟工作會議六大信號，擴內需與穩就業並重 - 富途牛牛,FXI,0,,,,,open
 20261213181655-374,2026-12-13T12:45:08+00:00,新聞: 中國政策,China policy meeting,華福證券陳興：中央經濟工作會議六大信號，擴內需與穩就業並重 - 富途牛牛,ASHR,0,,,,,open
-20261213181655-374,2026-12-13T12:45:08+00:00,新聞: 中國政策,China policy meeting,華福證券陳興：中央經濟工作會議六大信號，擴內需與穩就業並重 - 富途牛牛,^HSI,0,,,,,open
+20261213181655-374,2026-12-13T12:45:08+00:00,新聞: 中國政策,China policy meeting,華福證券陳興：中央經濟工作會議六大信號，擴內需與穩就業並重 - 富途牛牛,^HSI,0,2026-12-14T01:30:00+00:00,22331.8,-0.00010,,open
+20261214081038-377,2026-12-14T05:46:19+00:00,News: Big tech earnings,Chips / export controls,"Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says - CNBC",NVDA,-1,,,,,open
+20261214081038-377,2026-12-14T05:46:19+00:00,News: Big tech earnings,Chips / export controls,"Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says - CNBC",QQQ,-1,,,,,open
+20261214081040-379,2026-12-14T02:15:04+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議定調房地產新定位 與「推動經濟轉型發展」掛勾 - Plataforma Media,FXI,0,,,,,open
+20261214081040-379,2026-12-14T02:15:04+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議定調房地產新定位 與「推動經濟轉型發展」掛勾 - Plataforma Media,ASHR,0,,,,,open
+20261214081040-379,2026-12-14T02:15:04+00:00,新聞: 中國政策,China policy meeting,中央經濟工作會議定調房地產新定位 與「推動經濟轉型發展」掛勾 - Plataforma Media,^HSI,0,2026-12-14T02:16:00+00:00,22351.4,0.00008,,open
+20261214081042-382,2026-12-14T05:06:00+00:00,News: Trump tariffs,Tariffs (relief),"US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff - Bloomberg.com",SPY,1,,,,,open
+20261214081042-382,2026-12-14T05:06:00+00:00,News: Trump tariffs,Tariffs (relief),"US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff - Bloomberg.com",QQQ,1,,,,,open
+20261214081042-382,2026-12-14T05:06:00+00:00,News: Trump tariffs,Tariffs (relief),"US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff - Bloomberg.com",FXI,1,,,,,open
+20261214081042-382,2026-12-14T05:06:00+00:00,News: Trump tariffs,Tariffs (relief),"US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff - Bloomberg.com",ASHR,1,,,,,open
+20261214081042-382,2026-12-14T05:06:00+00:00,News: Trump tariffs,Tariffs (relief),"US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff - Bloomberg.com",^HSI,1,2026-12-14T05:06:00+00:00,22285.8,0.00192,,open
+20261214081044-387,2026-12-14T07:03:37+00:00,News: Crypto,Crypto (general),Bitcoin Price Forecast: BTC stalls as ETF inflows clash with Iran risk - FXStreet,BTC-USD,0,2026-12-14T07:04:00+00:00,47463.9,-0.00302,,open
+20261214081044-387,2026-12-14T07:03:37+00:00,News: Crypto,Crypto (general),Bitcoin Price Forecast: BTC stalls as ETF inflows clash with Iran risk - FXStreet,ETH-USD,0,2026-12-14T07:04:00+00:00,1483.49,0.00187,,open
+20261214081044-387,2026-12-14T07:03:37+00:00,News: Crypto,Crypto (general),Bitcoin Price Forecast: BTC stalls as ETF inflows clash with Iran risk - FXStreet,CL=F,0,2026-12-14T07:04:00+00:00,77.85,,,open
+20261214081044-387,2026-12-14T07:03:37+00:00,News: Crypto,Crypto (general),Bitcoin Price Forecast: BTC stalls as ETF inflows clash with Iran risk - FXStreet,GC=F,0,2026-12-14T07:04:00+00:00,3734.5,,,open
+20261214081045-391,2026-12-14T04:07:08+00:00,新聞: 中國政策,China easing / stimulus,經濟日報：擺脫擴內需即短期刺激慣性 - metrohk.com.hk,FXI,1,,,,,open
+20261214081045-391,2026-12-14T04:07:08+00:00,新聞: 中國政策,China easing / stimulus,經濟日報：擺脫擴內需即短期刺激慣性 - metrohk.com.hk,ASHR,1,,,,,open
+20261214081045-391,2026-12-14T04:07:08+00:00,新聞: 中國政策,China easing / stimulus,經濟日報：擺脫擴內需即短期刺激慣性 - metrohk.com.hk,^HSI,1,2026-12-14T05:00:00+00:00,22278.3,0.00087,,open
+20261214081047-394,2026-12-14T06:35:00+00:00,News: China economy,Fed (general),"China's 2027 Policy Blueprint: Rate Cuts and Trade-In Subsidies, But No Big Stimulus Figure - BigGo Finance",SPY,1,,,,,open
+20261214081047-394,2026-12-14T06:35:00+00:00,News: China economy,Fed (general),"China's 2027 Policy Blueprint: Rate Cuts and Trade-In Subsidies, But No Big Stimulus Figure - BigGo Finance",QQQ,1,,,,,open
+20261214081047-394,2026-12-14T06:35:00+00:00,News: China economy,Fed (general),"China's 2027 Policy Blueprint: Rate Cuts and Trade-In Subsidies, But No Big Stimulus Figure - BigGo Finance",FXI,1,,,,,open
+20261214081047-394,2026-12-14T06:35:00+00:00,News: China economy,Fed (general),"China's 2027 Policy Blueprint: Rate Cuts and Trade-In Subsidies, But No Big Stimulus Figure - BigGo Finance",ASHR,1,,,,,open
+20261214081047-394,2026-12-14T06:35:00+00:00,News: China economy,Fed (general),"China's 2027 Policy Blueprint: Rate Cuts and Trade-In Subsidies, But No Big Stimulus Figure - BigGo Finance",^HSI,1,2026-12-14T06:35:00+00:00,22332.7,-0.00045,,open
