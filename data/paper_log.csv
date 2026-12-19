@@ -607,8 +607,8 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261218041456-604,2026-12-18T03:22:00+00:00,News: Japan / BOJ / yen,BOJ hike,Bank of Japan Raises Rates to Highest Since 1995 - WSJ,JPY=X,-1,2026-12-18T03:22:00+00:00,161.185,-0.00075,,open
 20261218041458-606,2026-12-18T02:57:00+00:00,News: Japan / BOJ / yen,BOJ hike,"BOJ raises rates to 1.5%, most hikes in a single year since 1989 - Nikkei Asia",^N225,-1,2026-12-18T03:30:00+00:00,60512.9,-0.00042,,open
 20261218041458-606,2026-12-18T02:57:00+00:00,News: Japan / BOJ / yen,BOJ hike,"BOJ raises rates to 1.5%, most hikes in a single year since 1989 - Nikkei Asia",JPY=X,-1,2026-12-18T02:57:00+00:00,161.362,-0.00145,,open
-20261218104519-608,2026-12-18T07:15:00+00:00,News: Japan / BOJ / yen,Crypto (general),"Bank of Japan raises rates to 1.5% as Bitcoin slips below $45,000 - Crypto News",BTC-USD,-1,2026-12-18T07:15:00+00:00,44812.4,-0.00217,,open
-20261218104519-608,2026-12-18T07:15:00+00:00,News: Japan / BOJ / yen,Crypto (general),"Bank of Japan raises rates to 1.5% as Bitcoin slips below $45,000 - Crypto News",ETH-USD,-1,2026-12-18T07:15:00+00:00,1429.43,-0.00106,,open
+20261218104519-608,2026-12-18T07:15:00+00:00,News: Japan / BOJ / yen,Crypto (general),"Bank of Japan raises rates to 1.5% as Bitcoin slips below $45,000 - Crypto News",BTC-USD,-1,2026-12-18T07:15:00+00:00,44812.4,-0.00217,0.05086,done
+20261218104519-608,2026-12-18T07:15:00+00:00,News: Japan / BOJ / yen,Crypto (general),"Bank of Japan raises rates to 1.5% as Bitcoin slips below $45,000 - Crypto News",ETH-USD,-1,2026-12-18T07:15:00+00:00,1429.43,-0.00106,0.09581,done
 20261218104519-608,2026-12-18T07:15:00+00:00,News: Japan / BOJ / yen,Crypto (general),"Bank of Japan raises rates to 1.5% as Bitcoin slips below $45,000 - Crypto News",^N225,-1,,,,,open
 20261218104519-608,2026-12-18T07:15:00+00:00,News: Japan / BOJ / yen,Crypto (general),"Bank of Japan raises rates to 1.5% as Bitcoin slips below $45,000 - Crypto News",JPY=X,-1,2026-12-18T07:15:00+00:00,161.13,0.00097,,open
 20261218104521-612,2026-12-18T08:08:09+00:00,News: Trump tariffs,Tariffs (relief),"Trump claims India agreed to zero tariffs, USD 600 billion US purchases under trade deal - The Federal",SPY,1,2026-12-18T14:30:00+00:00,717.06,0.00612,,open
@@ -698,3 +698,20 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261219053805-694,2026-12-19T01:17:00+00:00,News: Elon Musk,Musk / Tesla,Elon Musk’s $500 million Nvidia chip claim still hangs over Tesla - TheStreet,QQQ,0,,,,,open
 20261219053807-697,2026-12-19T00:59:39+00:00,News: Big tech earnings,Chips / export controls,Nvidia (NVDA) share price outlook 2031: Earnings growth and Wall Street forecasts - Beinsure,NVDA,0,,,,,open
 20261219053807-697,2026-12-19T00:59:39+00:00,News: Big tech earnings,Chips / export controls,Nvidia (NVDA) share price outlook 2031: Earnings growth and Wall Street forecasts - Beinsure,QQQ,0,,,,,open
+20261219113636-699,2026-12-19T06:00:00+00:00,News: Trump tariffs,Tariffs (relief),Ambassador: Trump could delay tariffs on Canadian vehicles - timesdaily.com,SPY,1,,,,,open
+20261219113636-699,2026-12-19T06:00:00+00:00,News: Trump tariffs,Tariffs (relief),Ambassador: Trump could delay tariffs on Canadian vehicles - timesdaily.com,QQQ,1,,,,,open
+20261219113636-699,2026-12-19T06:00:00+00:00,News: Trump tariffs,Tariffs (relief),Ambassador: Trump could delay tariffs on Canadian vehicles - timesdaily.com,FXI,1,,,,,open
+20261219113636-699,2026-12-19T06:00:00+00:00,News: Trump tariffs,Tariffs (relief),Ambassador: Trump could delay tariffs on Canadian vehicles - timesdaily.com,ASHR,1,,,,,open
+20261219113636-699,2026-12-19T06:00:00+00:00,News: Trump tariffs,Tariffs (relief),Ambassador: Trump could delay tariffs on Canadian vehicles - timesdaily.com,^HSI,1,,,,,open
+20261219113638-704,2026-12-19T07:33:01+00:00,News: Japan / BOJ / yen,BOJ hike,Bank of Japan raises rate to 1.5% as companies pass higher costs on to shoppers - CEO Economy,^N225,-1,,,,,open
+20261219113638-704,2026-12-19T07:33:01+00:00,News: Japan / BOJ / yen,BOJ hike,Bank of Japan raises rate to 1.5% as companies pass higher costs on to shoppers - CEO Economy,JPY=X,-1,,,,,open
+20261219113640-706,2026-12-19T11:03:38+00:00,News: Japan / BOJ / yen,BOJ hike,Bank of Japan Raises Rates to 31-Year High | The Wall Street Journal - newspaper - Magzter,^N225,-1,,,,,open
+20261219113640-706,2026-12-19T11:03:38+00:00,News: Japan / BOJ / yen,BOJ hike,Bank of Japan Raises Rates to 31-Year High | The Wall Street Journal - newspaper - Magzter,JPY=X,-1,,,,,open
+20261219113641-708,2026-12-19T09:59:00+00:00,News: Crypto,Stock market mention,"Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - Stocktwits",SPY,0,,,,,open
+20261219113641-708,2026-12-19T09:59:00+00:00,News: Crypto,Stock market mention,"Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - Stocktwits",QQQ,0,,,,,open
+20261219113641-708,2026-12-19T09:59:00+00:00,News: Crypto,Stock market mention,"Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - Stocktwits",BTC-USD,0,2026-12-19T09:59:00+00:00,47034.7,0.00212,,open
+20261219113641-708,2026-12-19T09:59:00+00:00,News: Crypto,Stock market mention,"Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - Stocktwits",ETH-USD,0,2026-12-19T09:59:00+00:00,1566.96,0.00091,,open
+20261219113643-712,2026-12-19T09:05:00+00:00,新聞: 中國政策,China policy meeting,中國大陸中央經濟工作會議定調2027年外貿：貿易投資一體化升格為戰略，轉向進出口均衡布局 - BigGo 財經,FXI,0,,,,,open
+20261219113643-712,2026-12-19T09:05:00+00:00,新聞: 中國政策,China policy meeting,中國大陸中央經濟工作會議定調2027年外貿：貿易投資一體化升格為戰略，轉向進出口均衡布局 - BigGo 財經,ASHR,0,,,,,open
+20261219113643-712,2026-12-19T09:05:00+00:00,新聞: 中國政策,China policy meeting,中國大陸中央經濟工作會議定調2027年外貿：貿易投資一體化升格為戰略，轉向進出口均衡布局 - BigGo 財經,^HSI,0,,,,,open
+20261219113645-715,2026-12-19T07:51:32+00:00,News: Big tech earnings,Musk / Tesla,What is the revenue and earnings potential for Tesla from FSD EU adoption - Investing.com,TSLA,0,,,,,open
