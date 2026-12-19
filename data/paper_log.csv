@@ -724,3 +724,17 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261219163843-721,2026-12-19T14:06:00+00:00,News: Big tech earnings,Chips / export controls,Nvidia Expands Data Center Revenue With Vera Rubin Platform - cwibc.co.id,QQQ,0,,,,,open
 20261219163844-723,2026-12-19T14:04:00+00:00,News: Big tech earnings,Chips / export controls,Nvidia Expands AI Revenue Potential With Vera Rubin Systems - BeritaJejaring.co.id,NVDA,0,,,,,open
 20261219163844-723,2026-12-19T14:04:00+00:00,News: Big tech earnings,Chips / export controls,Nvidia Expands AI Revenue Potential With Vera Rubin Systems - BeritaJejaring.co.id,QQQ,0,,,,,open
+20261219200429-725,2026-12-19T17:04:00+00:00,News: Trump tariffs,Tariffs (relief),Trump Secures Vietnam Trade Deal to Limit 2027 Tariffs - cwibc.co.id,SPY,1,,,,,open
+20261219200429-725,2026-12-19T17:04:00+00:00,News: Trump tariffs,Tariffs (relief),Trump Secures Vietnam Trade Deal to Limit 2027 Tariffs - cwibc.co.id,QQQ,1,,,,,open
+20261219200429-725,2026-12-19T17:04:00+00:00,News: Trump tariffs,Tariffs (relief),Trump Secures Vietnam Trade Deal to Limit 2027 Tariffs - cwibc.co.id,FXI,1,,,,,open
+20261219200429-725,2026-12-19T17:04:00+00:00,News: Trump tariffs,Tariffs (relief),Trump Secures Vietnam Trade Deal to Limit 2027 Tariffs - cwibc.co.id,ASHR,1,,,,,open
+20261219200429-725,2026-12-19T17:04:00+00:00,News: Trump tariffs,Tariffs (relief),Trump Secures Vietnam Trade Deal to Limit 2027 Tariffs - cwibc.co.id,^HSI,1,,,,,open
+20261219200430-730,2026-12-19T16:58:07+00:00,News: Trump tariffs,Tariffs (relief),Trump Vietnam Trade Deal Seeks to Limit US Tariffs in 2027 - Demokratis.co.id,SPY,1,,,,,open
+20261219200430-730,2026-12-19T16:58:07+00:00,News: Trump tariffs,Tariffs (relief),Trump Vietnam Trade Deal Seeks to Limit US Tariffs in 2027 - Demokratis.co.id,QQQ,1,,,,,open
+20261219200430-730,2026-12-19T16:58:07+00:00,News: Trump tariffs,Tariffs (relief),Trump Vietnam Trade Deal Seeks to Limit US Tariffs in 2027 - Demokratis.co.id,FXI,1,,,,,open
+20261219200430-730,2026-12-19T16:58:07+00:00,News: Trump tariffs,Tariffs (relief),Trump Vietnam Trade Deal Seeks to Limit US Tariffs in 2027 - Demokratis.co.id,ASHR,1,,,,,open
+20261219200430-730,2026-12-19T16:58:07+00:00,News: Trump tariffs,Tariffs (relief),Trump Vietnam Trade Deal Seeks to Limit US Tariffs in 2027 - Demokratis.co.id,^HSI,1,,,,,open
+20261219200433-735,2026-12-19T19:15:02+00:00,News: Fed / rates,Fed hike / hawkish,"If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make - The Motley Fool",SPY,-1,,,,,open
+20261219200433-735,2026-12-19T19:15:02+00:00,News: Fed / rates,Fed hike / hawkish,"If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make - The Motley Fool",QQQ,-1,,,,,open
+20261219200433-735,2026-12-19T19:15:02+00:00,News: Fed / rates,Fed hike / hawkish,"If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make - The Motley Fool",BTC-USD,-1,2026-12-19T19:16:00+00:00,46895.8,,,open
+20261219200433-735,2026-12-19T19:15:02+00:00,News: Fed / rates,Fed hike / hawkish,"If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make - The Motley Fool",ETH-USD,-1,2026-12-19T19:16:00+00:00,1546.24,,,open
