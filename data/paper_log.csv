@@ -709,8 +709,8 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261219113640-706,2026-12-19T11:03:38+00:00,News: Japan / BOJ / yen,BOJ hike,Bank of Japan Raises Rates to 31-Year High | The Wall Street Journal - newspaper - Magzter,JPY=X,-1,,,,,open
 20261219113641-708,2026-12-19T09:59:00+00:00,News: Crypto,Stock market mention,"Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - Stocktwits",SPY,0,,,,,open
 20261219113641-708,2026-12-19T09:59:00+00:00,News: Crypto,Stock market mention,"Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - Stocktwits",QQQ,0,,,,,open
-20261219113641-708,2026-12-19T09:59:00+00:00,News: Crypto,Stock market mention,"Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - Stocktwits",BTC-USD,0,2026-12-19T09:59:00+00:00,47034.7,0.00212,,open
-20261219113641-708,2026-12-19T09:59:00+00:00,News: Crypto,Stock market mention,"Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - Stocktwits",ETH-USD,0,2026-12-19T09:59:00+00:00,1566.96,0.00091,,open
+20261219113641-708,2026-12-19T09:59:00+00:00,News: Crypto,Stock market mention,"Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - Stocktwits",BTC-USD,0,2026-12-19T09:59:00+00:00,47034.7,0.00212,-0.01256,done
+20261219113641-708,2026-12-19T09:59:00+00:00,News: Crypto,Stock market mention,"Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - Stocktwits",ETH-USD,0,2026-12-19T09:59:00+00:00,1566.96,0.00091,-0.01169,done
 20261219113643-712,2026-12-19T09:05:00+00:00,新聞: 中國政策,China policy meeting,中國大陸中央經濟工作會議定調2027年外貿：貿易投資一體化升格為戰略，轉向進出口均衡布局 - BigGo 財經,FXI,0,,,,,open
 20261219113643-712,2026-12-19T09:05:00+00:00,新聞: 中國政策,China policy meeting,中國大陸中央經濟工作會議定調2027年外貿：貿易投資一體化升格為戰略，轉向進出口均衡布局 - BigGo 財經,ASHR,0,,,,,open
 20261219113643-712,2026-12-19T09:05:00+00:00,新聞: 中國政策,China policy meeting,中國大陸中央經濟工作會議定調2027年外貿：貿易投資一體化升格為戰略，轉向進出口均衡布局 - BigGo 財經,^HSI,0,,,,,open
@@ -757,3 +757,10 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261220083819-752,2026-12-20T07:55:00+00:00,News: Geopolitics,Sanctions (general),"Iran’s oil exports to continue via alternative routes despite sanctions, says Pezeshkian - ANI News",SPY,0,,,,,open
 20261220083819-752,2026-12-20T07:55:00+00:00,News: Geopolitics,Sanctions (general),"Iran’s oil exports to continue via alternative routes despite sanctions, says Pezeshkian - ANI News",CL=F,0,,,,,open
 20261220083819-752,2026-12-20T07:55:00+00:00,News: Geopolitics,Sanctions (general),"Iran’s oil exports to continue via alternative routes despite sanctions, says Pezeshkian - ANI News",GC=F,0,,,,,open
+20261220150654-758,2026-12-20T14:52:00+00:00,News: Big tech earnings,Musk / Tesla,"Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits? - 24/7 Wall St.",TSLA,0,,,,,open
+20261220150656-759,2026-12-20T09:17:23+00:00,News: Big tech earnings,Chips / export controls,Nvidia Shares Rebound as Analysts Forecast Long Term Earnings Growth - BeritaJejaring.co.id,NVDA,0,,,,,open
+20261220150656-759,2026-12-20T09:17:23+00:00,News: Big tech earnings,Chips / export controls,Nvidia Shares Rebound as Analysts Forecast Long Term Earnings Growth - BeritaJejaring.co.id,QQQ,0,,,,,open
+20261220150658-761,2026-12-20T09:20:44+00:00,News: Big tech earnings,Chips / export controls,Nvidia Faces Valuation Debate Over $725 Billion Fiscal 2028 Revenue Forecast - gadget.qoo10.co.id,NVDA,0,,,,,open
+20261220150658-761,2026-12-20T09:20:44+00:00,News: Big tech earnings,Chips / export controls,Nvidia Faces Valuation Debate Over $725 Billion Fiscal 2028 Revenue Forecast - gadget.qoo10.co.id,QQQ,0,,,,,open
+20261220150659-763,2026-12-20T09:15:00+00:00,News: Big tech earnings,Chips / export controls,Nvidia Faces Valuation Debate as Revenue Forecast Reaches 725 Billion - Demokratis.co.id,NVDA,0,,,,,open
+20261220150659-763,2026-12-20T09:15:00+00:00,News: Big tech earnings,Chips / export controls,Nvidia Faces Valuation Debate as Revenue Forecast Reaches 725 Billion - Demokratis.co.id,QQQ,0,,,,,open
