@@ -745,3 +745,15 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261220021107-743,2026-12-20T00:31:19+00:00,新聞: 香港市場,Chips / export controls,深圳又火了一家晶片公司| 港股 - 鉅亨號,NVDA,0,,,,,open
 20261220021107-743,2026-12-20T00:31:19+00:00,新聞: 香港市場,Chips / export controls,深圳又火了一家晶片公司| 港股 - 鉅亨號,QQQ,0,,,,,open
 20261220021107-743,2026-12-20T00:31:19+00:00,新聞: 香港市場,Chips / export controls,深圳又火了一家晶片公司| 港股 - 鉅亨號,^HSI,0,,,,,open
+20261220083815-746,2026-12-20T03:16:21+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Inflation Underscores Need for Fed Hikes - The Conference Board,SPY,-1,,,,,open
+20261220083815-746,2026-12-20T03:16:21+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Inflation Underscores Need for Fed Hikes - The Conference Board,QQQ,-1,,,,,open
+20261220083815-746,2026-12-20T03:16:21+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Inflation Underscores Need for Fed Hikes - The Conference Board,BTC-USD,-1,2026-12-20T03:17:00+00:00,46306.7,0.00202,,open
+20261220083815-746,2026-12-20T03:16:21+00:00,News: US inflation & jobs,Fed hike / hawkish,November CPI Inflation Underscores Need for Fed Hikes - The Conference Board,ETH-USD,-1,2026-12-20T03:17:00+00:00,1539.52,0.00341,,open
+20261220083817-750,2026-12-20T02:38:00+00:00,News: Japan / BOJ / yen,BOJ hike,Bank of Japan raises rates to 31-year high of around 1.5% - Big News Network.com,^N225,-1,,,,,open
+20261220083817-750,2026-12-20T02:38:00+00:00,News: Japan / BOJ / yen,BOJ hike,Bank of Japan raises rates to 31-year high of around 1.5% - Big News Network.com,JPY=X,-1,,,,,open
+20261220083819-752,2026-12-20T07:55:00+00:00,News: Geopolitics,Sanctions (general),"Iran’s oil exports to continue via alternative routes despite sanctions, says Pezeshkian - ANI News",FXI,0,,,,,open
+20261220083819-752,2026-12-20T07:55:00+00:00,News: Geopolitics,Sanctions (general),"Iran’s oil exports to continue via alternative routes despite sanctions, says Pezeshkian - ANI News",ASHR,0,,,,,open
+20261220083819-752,2026-12-20T07:55:00+00:00,News: Geopolitics,Sanctions (general),"Iran’s oil exports to continue via alternative routes despite sanctions, says Pezeshkian - ANI News",^HSI,0,,,,,open
+20261220083819-752,2026-12-20T07:55:00+00:00,News: Geopolitics,Sanctions (general),"Iran’s oil exports to continue via alternative routes despite sanctions, says Pezeshkian - ANI News",SPY,0,,,,,open
+20261220083819-752,2026-12-20T07:55:00+00:00,News: Geopolitics,Sanctions (general),"Iran’s oil exports to continue via alternative routes despite sanctions, says Pezeshkian - ANI News",CL=F,0,,,,,open
+20261220083819-752,2026-12-20T07:55:00+00:00,News: Geopolitics,Sanctions (general),"Iran’s oil exports to continue via alternative routes despite sanctions, says Pezeshkian - ANI News",GC=F,0,,,,,open
