@@ -1106,8 +1106,8 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261224210547-1102,2026-12-24T19:26:00+00:00,News: US stocks,Tariffs (relief),Stocks Supported by US-China Trade Truce Extension - Nasdaq,FXI,1,,,,,open
 20261224210547-1102,2026-12-24T19:26:00+00:00,News: US stocks,Tariffs (relief),Stocks Supported by US-China Trade Truce Extension - Nasdaq,ASHR,1,,,,,open
 20261224210547-1102,2026-12-24T19:26:00+00:00,News: US stocks,Tariffs (relief),Stocks Supported by US-China Trade Truce Extension - Nasdaq,^HSI,1,,,,,open
-20261224210549-1107,2026-12-24T15:48:26+00:00,News: Crypto,Crypto (general),Crypto Markets Today: Bitcoin ETFs return to inflows as sanctions listings hit a record - TechBullion,BTC-USD,0,2026-12-24T15:49:00+00:00,49209.5,0.01200,,open
-20261224210549-1107,2026-12-24T15:48:26+00:00,News: Crypto,Crypto (general),Crypto Markets Today: Bitcoin ETFs return to inflows as sanctions listings hit a record - TechBullion,ETH-USD,0,2026-12-24T15:49:00+00:00,1573.11,0.00518,,open
+20261224210549-1107,2026-12-24T15:48:26+00:00,News: Crypto,Crypto (general),Crypto Markets Today: Bitcoin ETFs return to inflows as sanctions listings hit a record - TechBullion,BTC-USD,0,2026-12-24T15:49:00+00:00,49209.5,0.01200,0.00137,done
+20261224210549-1107,2026-12-24T15:48:26+00:00,News: Crypto,Crypto (general),Crypto Markets Today: Bitcoin ETFs return to inflows as sanctions listings hit a record - TechBullion,ETH-USD,0,2026-12-24T15:49:00+00:00,1573.11,0.00518,-0.00318,done
 20261224210549-1107,2026-12-24T15:48:26+00:00,News: Crypto,Crypto (general),Crypto Markets Today: Bitcoin ETFs return to inflows as sanctions listings hit a record - TechBullion,FXI,0,2026-12-24T15:49:00+00:00,31.835,0.00016,,open
 20261224210549-1107,2026-12-24T15:48:26+00:00,News: Crypto,Crypto (general),Crypto Markets Today: Bitcoin ETFs return to inflows as sanctions listings hit a record - TechBullion,ASHR,0,2026-12-24T15:49:00+00:00,28.885,-0.00016,,open
 20261224210549-1107,2026-12-24T15:48:26+00:00,News: Crypto,Crypto (general),Crypto Markets Today: Bitcoin ETFs return to inflows as sanctions listings hit a record - TechBullion,^HSI,0,,,,,open
@@ -1151,3 +1151,23 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261225084057-1146,2026-12-25T04:34:21+00:00,News: US inflation & jobs,US inflation cool,"Inflation eases, as ZiG & US dollar rates moderate - Herald.co.zw",ETH-USD,1,2026-12-25T04:35:00+00:00,1566.17,0.00592,,open
 20261225084059-1150,2026-12-25T07:05:56+00:00,News: Big tech earnings,Chips / export controls,"From Selling GPUs to Leasing and Revenue Sharing, How Is Nvidia's Profit Model Changing? - TradingKey",NVDA,0,,,,,open
 20261225084059-1150,2026-12-25T07:05:56+00:00,News: Big tech earnings,Chips / export controls,"From Selling GPUs to Leasing and Revenue Sharing, How Is Nvidia's Profit Model Changing? - TradingKey",QQQ,0,,,,,open
+20261225161845-1152,2026-12-25T11:18:49+00:00,News: Crypto,Crypto (general),"Bitcoin Price Today: BTC Fights to Hold $45,000 as ETF Outflows Return Before PCE Inflation - BBN Times",BTC-USD,0,2026-12-25T11:19:00+00:00,50238.9,-0.00095,,open
+20261225161845-1152,2026-12-25T11:18:49+00:00,News: Crypto,Crypto (general),"Bitcoin Price Today: BTC Fights to Hold $45,000 as ETF Outflows Return Before PCE Inflation - BBN Times",ETH-USD,0,2026-12-25T11:19:00+00:00,1607.79,0.00053,,open
+20261225161845-1152,2026-12-25T11:18:49+00:00,News: Crypto,Crypto (general),"Bitcoin Price Today: BTC Fights to Hold $45,000 as ETF Outflows Return Before PCE Inflation - BBN Times",SPY,0,,,,,open
+20261225161845-1152,2026-12-25T11:18:49+00:00,News: Crypto,Crypto (general),"Bitcoin Price Today: BTC Fights to Hold $45,000 as ETF Outflows Return Before PCE Inflation - BBN Times",QQQ,0,,,,,open
+20261225161847-1156,2026-12-25T11:59:57+00:00,新聞: 內地樓市,China property (general),專家：政策加碼托底樓市和股市明年A股港股科技股和紅利股值得關注- 財經 - 香港文匯報,FXI,0,,,,,open
+20261225161847-1156,2026-12-25T11:59:57+00:00,新聞: 內地樓市,China property (general),專家：政策加碼托底樓市和股市明年A股港股科技股和紅利股值得關注- 財經 - 香港文匯報,ASHR,0,,,,,open
+20261225161847-1156,2026-12-25T11:59:57+00:00,新聞: 內地樓市,China property (general),專家：政策加碼托底樓市和股市明年A股港股科技股和紅利股值得關注- 財經 - 香港文匯報,^HSI,0,,,,,open
+20261225161849-1159,2026-12-25T15:55:22+00:00,新聞: 內地樓市,China property (general),地方政府無力善後廣東國企陷困境| 債券 | 中國經濟| 房地產 - 台灣大紀元,FXI,0,,,,,open
+20261225161849-1159,2026-12-25T15:55:22+00:00,新聞: 內地樓市,China property (general),地方政府無力善後廣東國企陷困境| 債券 | 中國經濟| 房地產 - 台灣大紀元,ASHR,0,,,,,open
+20261225161849-1159,2026-12-25T15:55:22+00:00,新聞: 內地樓市,China property (general),地方政府無力善後廣東國企陷困境| 債券 | 中國經濟| 房地產 - 台灣大紀元,^HSI,0,,,,,open
+20261225161849-1159,2026-12-25T15:55:22+00:00,新聞: 內地樓市,China property (general),地方政府無力善後廣東國企陷困境| 債券 | 中國經濟| 房地產 - 台灣大紀元,CL=F,0,,,,,open
+20261225161849-1159,2026-12-25T15:55:22+00:00,新聞: 內地樓市,China property (general),地方政府無力善後廣東國企陷困境| 債券 | 中國經濟| 房地產 - 台灣大紀元,GC=F,0,,,,,open
+20261225161851-1164,2026-12-25T13:40:50+00:00,News: Geopolitics,Sanctions (general),Iran’s oil dilemma: IRGC promises an economy beyond crude exports as sanctions bite - Business Upturn,FXI,0,,,,,open
+20261225161851-1164,2026-12-25T13:40:50+00:00,News: Geopolitics,Sanctions (general),Iran’s oil dilemma: IRGC promises an economy beyond crude exports as sanctions bite - Business Upturn,ASHR,0,,,,,open
+20261225161851-1164,2026-12-25T13:40:50+00:00,News: Geopolitics,Sanctions (general),Iran’s oil dilemma: IRGC promises an economy beyond crude exports as sanctions bite - Business Upturn,^HSI,0,,,,,open
+20261225161851-1164,2026-12-25T13:40:50+00:00,News: Geopolitics,Sanctions (general),Iran’s oil dilemma: IRGC promises an economy beyond crude exports as sanctions bite - Business Upturn,SPY,0,,,,,open
+20261225161851-1164,2026-12-25T13:40:50+00:00,News: Geopolitics,Sanctions (general),Iran’s oil dilemma: IRGC promises an economy beyond crude exports as sanctions bite - Business Upturn,CL=F,0,,,,,open
+20261225161851-1164,2026-12-25T13:40:50+00:00,News: Geopolitics,Sanctions (general),Iran’s oil dilemma: IRGC promises an economy beyond crude exports as sanctions bite - Business Upturn,GC=F,0,,,,,open
+20261225161853-1170,2026-12-25T13:52:00+00:00,News: Big tech earnings,Chips / export controls,Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market - 24/7 Wall St.,NVDA,0,,,,,open
+20261225161853-1170,2026-12-25T13:52:00+00:00,News: Big tech earnings,Chips / export controls,Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market - 24/7 Wall St.,QQQ,0,,,,,open
