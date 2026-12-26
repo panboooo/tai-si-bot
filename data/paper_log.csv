@@ -1185,3 +1185,7 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261225212822-1180,2026-12-25T20:23:20+00:00,News: US inflation & jobs,Fed (general),"Tokyo Core CPI Rises 3.1%, Highest in 18 Months, Raising Odds of Another BOJ Rate Hike - bloomingbit",^N225,0,,,,,open
 20261225212824-1184,2026-12-25T20:08:02+00:00,News: Big tech earnings,Chips / export controls,"Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Motley Fool",NVDA,0,,,,,open
 20261225212824-1184,2026-12-25T20:08:02+00:00,News: Big tech earnings,Chips / export controls,"Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Motley Fool",QQQ,0,,,,,open
+20261226013321-1186,2026-12-26T01:24:00+00:00,News: Geopolitics,Geopolitics escalation,"Airstrike Hits Fuel Vessel at Yemen Port, Houthis Report Two Dead - ClashReport",SPY,0,,,,,open
+20261226013321-1186,2026-12-26T01:24:00+00:00,News: Geopolitics,Geopolitics escalation,"Airstrike Hits Fuel Vessel at Yemen Port, Houthis Report Two Dead - ClashReport",^HSI,0,,,,,open
+20261226013321-1186,2026-12-26T01:24:00+00:00,News: Geopolitics,Geopolitics escalation,"Airstrike Hits Fuel Vessel at Yemen Port, Houthis Report Two Dead - ClashReport",CL=F,0,,,,,open
+20261226013321-1186,2026-12-26T01:24:00+00:00,News: Geopolitics,Geopolitics escalation,"Airstrike Hits Fuel Vessel at Yemen Port, Houthis Report Two Dead - ClashReport",GC=F,0,,,,,open
