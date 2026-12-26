@@ -1215,8 +1215,8 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261226150631-1211,2026-12-26T09:11:12+00:00,News: China economy,China easing / stimulus,3 China AI Infrastructure Stocks Investors May Revisit After PBOC Easing - Simply Wall St,^HSI,1,,,,,open
 20261226193539-1214,2026-12-26T19:02:00+00:00,News: Oil & gold,Fed hike / hawkish,Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite - ClashReport,SPY,-1,,,,,open
 20261226193539-1214,2026-12-26T19:02:00+00:00,News: Oil & gold,Fed hike / hawkish,Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite - ClashReport,QQQ,-1,,,,,open
-20261226193539-1214,2026-12-26T19:02:00+00:00,News: Oil & gold,Fed hike / hawkish,Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite - ClashReport,BTC-USD,-1,2026-12-26T19:02:00+00:00,49534.8,,,open
-20261226193539-1214,2026-12-26T19:02:00+00:00,News: Oil & gold,Fed hike / hawkish,Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite - ClashReport,ETH-USD,-1,2026-12-26T19:02:00+00:00,1580.51,,,open
+20261226193539-1214,2026-12-26T19:02:00+00:00,News: Oil & gold,Fed hike / hawkish,Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite - ClashReport,BTC-USD,-1,2026-12-26T19:02:00+00:00,49534.8,-0.00252,,open
+20261226193539-1214,2026-12-26T19:02:00+00:00,News: Oil & gold,Fed hike / hawkish,Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite - ClashReport,ETH-USD,-1,2026-12-26T19:02:00+00:00,1580.51,-0.00107,,open
 20261226193539-1214,2026-12-26T19:02:00+00:00,News: Oil & gold,Fed hike / hawkish,Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite - ClashReport,CL=F,-1,,,,,open
 20261226193539-1214,2026-12-26T19:02:00+00:00,News: Oil & gold,Fed hike / hawkish,Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite - ClashReport,GC=F,-1,,,,,open
 20261226193541-1220,2026-12-26T18:11:00+00:00,News: Japan / BOJ / yen,Fed cut / dovish,Citi sees ¥150 yen if Fed cuts rates in 2027 - JournalArta,SPY,1,,,,,open
@@ -1227,3 +1227,7 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261226193541-1220,2026-12-26T18:11:00+00:00,News: Japan / BOJ / yen,Fed cut / dovish,Citi sees ¥150 yen if Fed cuts rates in 2027 - JournalArta,^N225,1,,,,,open
 20261226193542-1226,2026-12-26T15:32:49+00:00,News: Big tech earnings,Chips / export controls,"Nvidia Is Down 24.9% in 2026 While Revenue Doubled. Is It Time to Sell, or Load Up? - TIKR.com",NVDA,0,,,,,open
 20261226193542-1226,2026-12-26T15:32:49+00:00,News: Big tech earnings,Chips / export controls,"Nvidia Is Down 24.9% in 2026 While Revenue Doubled. Is It Time to Sell, or Load Up? - TIKR.com",QQQ,0,,,,,open
+20261226232702-1228,2026-12-26T20:24:05+00:00,News: Crypto,Fed hike / hawkish,Coinbase sees Fed hikes and quantum risks weighing on crypto into 2027 despite on-chain growth - Crypto Reporter,SPY,-1,,,,,open
+20261226232702-1228,2026-12-26T20:24:05+00:00,News: Crypto,Fed hike / hawkish,Coinbase sees Fed hikes and quantum risks weighing on crypto into 2027 despite on-chain growth - Crypto Reporter,QQQ,-1,,,,,open
+20261226232702-1228,2026-12-26T20:24:05+00:00,News: Crypto,Fed hike / hawkish,Coinbase sees Fed hikes and quantum risks weighing on crypto into 2027 despite on-chain growth - Crypto Reporter,BTC-USD,-1,2026-12-26T20:25:00+00:00,49369.9,-0.00174,,open
+20261226232702-1228,2026-12-26T20:24:05+00:00,News: Crypto,Fed hike / hawkish,Coinbase sees Fed hikes and quantum risks weighing on crypto into 2027 despite on-chain growth - Crypto Reporter,ETH-USD,-1,2026-12-26T20:25:00+00:00,1576.05,-0.00208,,open
