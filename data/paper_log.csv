@@ -1371,7 +1371,7 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261229103236-1368,2026-12-29T06:48:01+00:00,News: Trump tariffs,Tariffs (relief),us attack on cuba trump reason china tariff cut ajay bagga - Zee Business,QQQ,1,2026-12-29T14:30:00+00:00,677.49,0.00137,,open
 20261229103236-1368,2026-12-29T06:48:01+00:00,News: Trump tariffs,Tariffs (relief),us attack on cuba trump reason china tariff cut ajay bagga - Zee Business,FXI,1,2026-12-29T14:30:00+00:00,31.44,-0.00445,,open
 20261229103236-1368,2026-12-29T06:48:01+00:00,News: Trump tariffs,Tariffs (relief),us attack on cuba trump reason china tariff cut ajay bagga - Zee Business,ASHR,1,2026-12-29T14:30:00+00:00,28.68,-0.00122,,open
-20261229103236-1368,2026-12-29T06:48:01+00:00,News: Trump tariffs,Tariffs (relief),us attack on cuba trump reason china tariff cut ajay bagga - Zee Business,^HSI,1,2026-12-29T06:49:00+00:00,22578.3,-0.00230,,open
+20261229103236-1368,2026-12-29T06:48:01+00:00,News: Trump tariffs,Tariffs (relief),us attack on cuba trump reason china tariff cut ajay bagga - Zee Business,^HSI,1,2026-12-29T06:49:00+00:00,22578.3,-0.00230,0.00558,done
 20261229181744-1373,2026-12-29T14:27:30+00:00,Trump (Truth Social),Geopolitics (general),"Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on the Democrats’ constantly threatening the Republican Party with",CL=F,0,2026-12-29T14:28:00+00:00,80.02,0.00025,,open
 20261229181744-1373,2026-12-29T14:27:30+00:00,Trump (Truth Social),Geopolitics (general),"Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on the Democrats’ constantly threatening the Republican Party with",GC=F,0,2026-12-29T14:28:00+00:00,3601,-0.00750,,open
 20261229181747-1375,2026-12-29T15:23:36+00:00,News: Trump tariffs,Tariffs (relief),"Epstein vote signals cracks, but Canada tariff relief? - Winnipeg Sun",SPY,1,2026-12-29T15:24:00+00:00,737.045,-0.00069,,open
@@ -1408,3 +1408,21 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261230051654-1404,2026-12-30T01:06:48+00:00,News: China economy,China easing / stimulus,China extends economic stimulus into 2027 but cuts subsidies for smartphones and petrol cars - Proactive Investors Australia,^HSI,1,2026-12-30T01:30:00+00:00,22447.6,0.01300,,open
 20261230051656-1407,2026-12-30T03:06:25+00:00,新聞: 穩定幣,Crypto (general),阿根廷啟動投資移民計畫 全面封殺比特幣與穩定幣繳費 - LIFE 生活網,BTC-USD,0,2026-12-30T03:07:00+00:00,48186.6,-0.01005,,open
 20261230051656-1407,2026-12-30T03:06:25+00:00,新聞: 穩定幣,Crypto (general),阿根廷啟動投資移民計畫 全面封殺比特幣與穩定幣繳費 - LIFE 生活網,ETH-USD,0,2026-12-30T03:07:00+00:00,1544.75,-0.00658,,open
+20261230130419-1409,2026-12-30T10:22:10+00:00,新聞: 內地樓市,China property (general),港股異動| 內房股顯著分化房企融資邏輯重構未來融資競爭將是項目經營能力的競爭作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞,FXI,0,,,,,open
+20261230130419-1409,2026-12-30T10:22:10+00:00,新聞: 內地樓市,China property (general),港股異動| 內房股顯著分化房企融資邏輯重構未來融資競爭將是項目經營能力的競爭作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞,ASHR,0,,,,,open
+20261230130419-1409,2026-12-30T10:22:10+00:00,新聞: 內地樓市,China property (general),港股異動| 內房股顯著分化房企融資邏輯重構未來融資競爭將是項目經營能力的競爭作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞,^HSI,0,,,,,open
+20261230130420-1412,2026-12-30T07:41:00+00:00,新聞: 內地樓市,China property (general),港股異動| 中國建築國際(03311)尾盤漲超5% 房地產新政利好裝配式建築MiC相關業務有望放量作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞,FXI,0,,,,,open
+20261230130420-1412,2026-12-30T07:41:00+00:00,新聞: 內地樓市,China property (general),港股異動| 中國建築國際(03311)尾盤漲超5% 房地產新政利好裝配式建築MiC相關業務有望放量作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞,ASHR,0,,,,,open
+20261230130420-1412,2026-12-30T07:41:00+00:00,新聞: 內地樓市,China property (general),港股異動| 中國建築國際(03311)尾盤漲超5% 房地產新政利好裝配式建築MiC相關業務有望放量作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞,^HSI,0,2026-12-30T07:41:00+00:00,22720.4,,,open
+20261230130423-1415,2026-12-30T09:46:10+00:00,新聞: 香港市場,Chips / export controls,中國芯片設計商曦華科技和芯天下港股首秀飆逾一倍，合計集資約9.7億港元 - TradingView,NVDA,0,,,,,open
+20261230130423-1415,2026-12-30T09:46:10+00:00,新聞: 香港市場,Chips / export controls,中國芯片設計商曦華科技和芯天下港股首秀飆逾一倍，合計集資約9.7億港元 - TradingView,QQQ,0,,,,,open
+20261230130423-1415,2026-12-30T09:46:10+00:00,新聞: 香港市場,Chips / export controls,中國芯片設計商曦華科技和芯天下港股首秀飆逾一倍，合計集資約9.7億港元 - TradingView,^HSI,0,,,,,open
+20261230130424-1418,2026-12-30T08:32:00+00:00,新聞: 香港市場,Chips / export controls,港股收評：恒指升1%，中字頭權重股力撐大市，兩隻首日上市的芯片股飆升翻倍 - TradingView,NVDA,0,,,,,open
+20261230130424-1418,2026-12-30T08:32:00+00:00,新聞: 香港市場,Chips / export controls,港股收評：恒指升1%，中字頭權重股力撐大市，兩隻首日上市的芯片股飆升翻倍 - TradingView,QQQ,0,,,,,open
+20261230130424-1418,2026-12-30T08:32:00+00:00,新聞: 香港市場,Chips / export controls,港股收評：恒指升1%，中字頭權重股力撐大市，兩隻首日上市的芯片股飆升翻倍 - TradingView,^HSI,0,,,,,open
+20261230130427-1421,2026-12-30T08:10:00+00:00,News: Japan / BOJ / yen,Crypto (general),Tokyo CPI Jumps Again: Is Bitcoin Facing a BOJ Shock in January? - CoinGabbar,BTC-USD,0,2026-12-30T08:10:00+00:00,48520.5,0.00421,,open
+20261230130427-1421,2026-12-30T08:10:00+00:00,News: Japan / BOJ / yen,Crypto (general),Tokyo CPI Jumps Again: Is Bitcoin Facing a BOJ Shock in January? - CoinGabbar,ETH-USD,0,2026-12-30T08:10:00+00:00,1570.15,0.00267,,open
+20261230130427-1421,2026-12-30T08:10:00+00:00,News: Japan / BOJ / yen,Crypto (general),Tokyo CPI Jumps Again: Is Bitcoin Facing a BOJ Shock in January? - CoinGabbar,SPY,0,,,,,open
+20261230130427-1421,2026-12-30T08:10:00+00:00,News: Japan / BOJ / yen,Crypto (general),Tokyo CPI Jumps Again: Is Bitcoin Facing a BOJ Shock in January? - CoinGabbar,QQQ,0,,,,,open
+20261230130427-1421,2026-12-30T08:10:00+00:00,News: Japan / BOJ / yen,Crypto (general),Tokyo CPI Jumps Again: Is Bitcoin Facing a BOJ Shock in January? - CoinGabbar,JPY=X,0,2026-12-30T08:10:00+00:00,162.485,-0.00010,,open
+20261230130427-1421,2026-12-30T08:10:00+00:00,News: Japan / BOJ / yen,Crypto (general),Tokyo CPI Jumps Again: Is Bitcoin Facing a BOJ Shock in January? - CoinGabbar,^N225,0,,,,,open
