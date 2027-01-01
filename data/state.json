@@ -1,5 +1,5 @@
 {
- "last_digest": "2026-12-31",
+ "last_digest": "2027-01-01",
  "recent_items": [
   {
    "title": "US' Trump tariff on refined copper sends prices soaring - BNamericas",
@@ -2756,10 +2756,6 @@
   {
    "time": "2026-12-31T08:24:40.076890+00:00",
    "text": "📈 <b>Oil (WTI)</b> +4.6% vs previous close → 79.85"
-  },
-  {
-   "time": "2026-12-31T01:16:17.730123+00:00",
-   "text": "📈 <b>Bitcoin</b> +7.2% vs previous close → 51,487.36"
   }
  ],
  "calendar": [
@@ -2771,7 +2767,7 @@
    "previous": ""
   }
  ],
- "calendar_fetched": "2026-12-31T16:41:15.812014+00:00",
+ "calendar_fetched": "2027-01-01T03:13:37.653216+00:00",
  "calendar_warned": [
   "USD|Core Retail Sales m/m|2026-12-16T13:30:00+00:00",
   "USD|Retail Sales m/m|2026-12-16T13:30:00+00:00"
