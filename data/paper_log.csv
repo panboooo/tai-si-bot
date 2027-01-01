@@ -1470,13 +1470,13 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261231011616-1467,2026-12-30T22:37:00+00:00,News: Big tech earnings,Chips / export controls,Nvidia-linked stock hits 52-week high despite declining revenue - TheStreet,QQQ,0,2026-12-31T14:30:00+00:00,668.5,-0.00727,,open
 20261231082430-1469,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息 利淡港股短期走勢 - TVB,SPY,-1,2026-12-31T14:30:00+00:00,728.43,-0.00498,,open
 20261231082430-1469,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息 利淡港股短期走勢 - TVB,QQQ,-1,2026-12-31T14:30:00+00:00,668.5,-0.00727,,open
-20261231082430-1469,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息 利淡港股短期走勢 - TVB,BTC-USD,-1,2026-12-31T03:47:00+00:00,51003.1,0.00437,,open
-20261231082430-1469,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息 利淡港股短期走勢 - TVB,ETH-USD,-1,2026-12-31T03:47:00+00:00,1643.2,0.00112,,open
+20261231082430-1469,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息 利淡港股短期走勢 - TVB,BTC-USD,-1,2026-12-31T03:47:00+00:00,51003.1,0.00437,-0.03513,done
+20261231082430-1469,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息 利淡港股短期走勢 - TVB,ETH-USD,-1,2026-12-31T03:47:00+00:00,1643.2,0.00112,-0.03152,done
 20261231082430-1469,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息 利淡港股短期走勢 - TVB,^HSI,-1,2026-12-31T03:47:00+00:00,22667.1,,,open
 20261231082432-1474,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息恒指，收市，，利淡港股短期走勢 - TVB,SPY,-1,2026-12-31T14:30:00+00:00,728.43,-0.00498,,open
 20261231082432-1474,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息恒指，收市，，利淡港股短期走勢 - TVB,QQQ,-1,2026-12-31T14:30:00+00:00,668.5,-0.00727,,open
-20261231082432-1474,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息恒指，收市，，利淡港股短期走勢 - TVB,BTC-USD,-1,2026-12-31T03:47:00+00:00,51003.1,0.00437,,open
-20261231082432-1474,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息恒指，收市，，利淡港股短期走勢 - TVB,ETH-USD,-1,2026-12-31T03:47:00+00:00,1643.2,0.00112,,open
+20261231082432-1474,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息恒指，收市，，利淡港股短期走勢 - TVB,BTC-USD,-1,2026-12-31T03:47:00+00:00,51003.1,0.00437,-0.03513,done
+20261231082432-1474,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息恒指，收市，，利淡港股短期走勢 - TVB,ETH-USD,-1,2026-12-31T03:47:00+00:00,1643.2,0.00112,-0.03152,done
 20261231082432-1474,2026-12-31T03:47:00+00:00,新聞: 香港市場,Fed hike / hawkish,市場人士指聯儲局議息紀錄傾向再加息恒指，收市，，利淡港股短期走勢 - TVB,^HSI,-1,2026-12-31T03:47:00+00:00,22667.1,,,open
 20261231082434-1479,2026-12-31T05:47:21+00:00,News: Trump tariffs,Tariffs (escalation),U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets - The New York Times,SPY,-1,2026-12-31T14:30:00+00:00,728.43,-0.00498,,open
 20261231082434-1479,2026-12-31T05:47:21+00:00,News: Trump tariffs,Tariffs (escalation),U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets - The New York Times,QQQ,-1,2026-12-31T14:30:00+00:00,668.5,-0.00727,,open
@@ -1555,3 +1555,33 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20261231223051-1551,2026-12-31T22:10:03+00:00,News: Trump tariffs,Tariffs (escalation),"Breaking News: President Trump said he would raise tariffs on Canadian cars and auto parts, reigniting a monthslong trade war. https://nytimes.visitlink.me/_eoazP - Facebook",FXI,-1,,,,,open
 20261231223051-1551,2026-12-31T22:10:03+00:00,News: Trump tariffs,Tariffs (escalation),"Breaking News: President Trump said he would raise tariffs on Canadian cars and auto parts, reigniting a monthslong trade war. https://nytimes.visitlink.me/_eoazP - Facebook",ASHR,-1,,,,,open
 20261231223051-1551,2026-12-31T22:10:03+00:00,News: Trump tariffs,Tariffs (escalation),"Breaking News: President Trump said he would raise tariffs on Canadian cars and auto parts, reigniting a monthslong trade war. https://nytimes.visitlink.me/_eoazP - Facebook",^HSI,-1,,,,,open
+20270101114151-1556,2027-01-01T10:10:54+00:00,News: Trump tariffs,Tariffs (escalation),"US raises tariff on Canadian autos, intensifying trade war - Reuters",SPY,-1,,,,,open
+20270101114151-1556,2027-01-01T10:10:54+00:00,News: Trump tariffs,Tariffs (escalation),"US raises tariff on Canadian autos, intensifying trade war - Reuters",QQQ,-1,,,,,open
+20270101114151-1556,2027-01-01T10:10:54+00:00,News: Trump tariffs,Tariffs (escalation),"US raises tariff on Canadian autos, intensifying trade war - Reuters",FXI,-1,,,,,open
+20270101114151-1556,2027-01-01T10:10:54+00:00,News: Trump tariffs,Tariffs (escalation),"US raises tariff on Canadian autos, intensifying trade war - Reuters",ASHR,-1,,,,,open
+20270101114151-1556,2027-01-01T10:10:54+00:00,News: Trump tariffs,Tariffs (escalation),"US raises tariff on Canadian autos, intensifying trade war - Reuters",^HSI,-1,,,,,open
+20270101114152-1561,2027-01-01T10:00:13+00:00,News: Trump tariffs,Tariffs (escalation),"On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong. See link below ⬇️ 📸 GEOFF ROBINS, AFP via Getty Images - F",SPY,-1,,,,,open
+20270101114152-1561,2027-01-01T10:00:13+00:00,News: Trump tariffs,Tariffs (escalation),"On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong. See link below ⬇️ 📸 GEOFF ROBINS, AFP via Getty Images - F",QQQ,-1,,,,,open
+20270101114152-1561,2027-01-01T10:00:13+00:00,News: Trump tariffs,Tariffs (escalation),"On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong. See link below ⬇️ 📸 GEOFF ROBINS, AFP via Getty Images - F",FXI,-1,,,,,open
+20270101114152-1561,2027-01-01T10:00:13+00:00,News: Trump tariffs,Tariffs (escalation),"On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong. See link below ⬇️ 📸 GEOFF ROBINS, AFP via Getty Images - F",ASHR,-1,,,,,open
+20270101114152-1561,2027-01-01T10:00:13+00:00,News: Trump tariffs,Tariffs (escalation),"On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong. See link below ⬇️ 📸 GEOFF ROBINS, AFP via Getty Images - F",^HSI,-1,,,,,open
+20270101114154-1566,2027-01-01T10:06:00+00:00,News: Trump tariffs,Tariffs (escalation),Trump raises tariffs on cars from Canada to 35% in latest protectionist move - The Independent,SPY,-1,,,,,open
+20270101114154-1566,2027-01-01T10:06:00+00:00,News: Trump tariffs,Tariffs (escalation),Trump raises tariffs on cars from Canada to 35% in latest protectionist move - The Independent,QQQ,-1,,,,,open
+20270101114154-1566,2027-01-01T10:06:00+00:00,News: Trump tariffs,Tariffs (escalation),Trump raises tariffs on cars from Canada to 35% in latest protectionist move - The Independent,FXI,-1,,,,,open
+20270101114154-1566,2027-01-01T10:06:00+00:00,News: Trump tariffs,Tariffs (escalation),Trump raises tariffs on cars from Canada to 35% in latest protectionist move - The Independent,ASHR,-1,,,,,open
+20270101114154-1566,2027-01-01T10:06:00+00:00,News: Trump tariffs,Tariffs (escalation),Trump raises tariffs on cars from Canada to 35% in latest protectionist move - The Independent,^HSI,-1,,,,,open
+20270101114155-1571,2027-01-01T10:29:47+00:00,News: Trump tariffs,Tariffs (escalation),Trump raises tariffs on cars and auto parts from Canada to 35% - voz.us,SPY,-1,,,,,open
+20270101114155-1571,2027-01-01T10:29:47+00:00,News: Trump tariffs,Tariffs (escalation),Trump raises tariffs on cars and auto parts from Canada to 35% - voz.us,QQQ,-1,,,,,open
+20270101114155-1571,2027-01-01T10:29:47+00:00,News: Trump tariffs,Tariffs (escalation),Trump raises tariffs on cars and auto parts from Canada to 35% - voz.us,FXI,-1,,,,,open
+20270101114155-1571,2027-01-01T10:29:47+00:00,News: Trump tariffs,Tariffs (escalation),Trump raises tariffs on cars and auto parts from Canada to 35% - voz.us,ASHR,-1,,,,,open
+20270101114155-1571,2027-01-01T10:29:47+00:00,News: Trump tariffs,Tariffs (escalation),Trump raises tariffs on cars and auto parts from Canada to 35% - voz.us,^HSI,-1,,,,,open
+20270101114157-1576,2027-01-01T10:26:00+00:00,News: Trump tariffs,Tariffs (escalation),What we know as Trump hits Canadian car industry with new tariffs - The Independent,SPY,-1,,,,,open
+20270101114157-1576,2027-01-01T10:26:00+00:00,News: Trump tariffs,Tariffs (escalation),What we know as Trump hits Canadian car industry with new tariffs - The Independent,QQQ,-1,,,,,open
+20270101114157-1576,2027-01-01T10:26:00+00:00,News: Trump tariffs,Tariffs (escalation),What we know as Trump hits Canadian car industry with new tariffs - The Independent,FXI,-1,,,,,open
+20270101114157-1576,2027-01-01T10:26:00+00:00,News: Trump tariffs,Tariffs (escalation),What we know as Trump hits Canadian car industry with new tariffs - The Independent,ASHR,-1,,,,,open
+20270101114157-1576,2027-01-01T10:26:00+00:00,News: Trump tariffs,Tariffs (escalation),What we know as Trump hits Canadian car industry with new tariffs - The Independent,^HSI,-1,,,,,open
+20270101114159-1581,2027-01-01T10:35:00+00:00,News: Trump tariffs,Tariffs (escalation),Why did Trump raise tariffs on Canada again? - The Business Standard,SPY,-1,,,,,open
+20270101114159-1581,2027-01-01T10:35:00+00:00,News: Trump tariffs,Tariffs (escalation),Why did Trump raise tariffs on Canada again? - The Business Standard,QQQ,-1,,,,,open
+20270101114159-1581,2027-01-01T10:35:00+00:00,News: Trump tariffs,Tariffs (escalation),Why did Trump raise tariffs on Canada again? - The Business Standard,FXI,-1,,,,,open
+20270101114159-1581,2027-01-01T10:35:00+00:00,News: Trump tariffs,Tariffs (escalation),Why did Trump raise tariffs on Canada again? - The Business Standard,ASHR,-1,,,,,open
+20270101114159-1581,2027-01-01T10:35:00+00:00,News: Trump tariffs,Tariffs (escalation),Why did Trump raise tariffs on Canada again? - The Business Standard,^HSI,-1,,,,,open
