@@ -1639,3 +1639,26 @@ alert_id,published_utc,source,topic,title,asset,direction,entry_time,entry_price
 20270102010800-1634,2027-01-01T22:36:02+00:00,News: Trump tariffs,Tariffs (general),"Trump Tariffs, Chinese Auto Ban, and Iran Tensions Trigger Bond Sell-Off and Bitcoin Volatility - Crowdfund Insider",ETH-USD,0,2027-01-01T22:37:00+00:00,1568.63,-0.01632,,open
 20270102010800-1634,2027-01-01T22:36:02+00:00,News: Trump tariffs,Tariffs (general),"Trump Tariffs, Chinese Auto Ban, and Iran Tensions Trigger Bond Sell-Off and Bitcoin Volatility - Crowdfund Insider",CL=F,0,,,,,open
 20270102010800-1634,2027-01-01T22:36:02+00:00,News: Trump tariffs,Tariffs (general),"Trump Tariffs, Chinese Auto Ban, and Iran Tensions Trigger Bond Sell-Off and Bitcoin Volatility - Crowdfund Insider",GC=F,0,,,,,open
+20270102081121-1640,2027-01-02T04:23:43+00:00,News: Geopolitics,Geopolitics escalation,"US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",SPY,0,,,,,open
+20270102081121-1640,2027-01-02T04:23:43+00:00,News: Geopolitics,Geopolitics escalation,"US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",^HSI,0,,,,,open
+20270102081121-1640,2027-01-02T04:23:43+00:00,News: Geopolitics,Geopolitics escalation,"US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",CL=F,0,,,,,open
+20270102081121-1640,2027-01-02T04:23:43+00:00,News: Geopolitics,Geopolitics escalation,"US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",GC=F,0,,,,,open
+20270102081122-1644,2027-01-02T04:09:03+00:00,News: Oil & gold,Geopolitics escalation,"U.S., Israel launch renewed airstrikes on Iran, potential impacts on the oil market uncertain - KHOU",SPY,0,,,,,open
+20270102081122-1644,2027-01-02T04:09:03+00:00,News: Oil & gold,Geopolitics escalation,"U.S., Israel launch renewed airstrikes on Iran, potential impacts on the oil market uncertain - KHOU",^HSI,0,,,,,open
+20270102081122-1644,2027-01-02T04:09:03+00:00,News: Oil & gold,Geopolitics escalation,"U.S., Israel launch renewed airstrikes on Iran, potential impacts on the oil market uncertain - KHOU",CL=F,0,,,,,open
+20270102081122-1644,2027-01-02T04:09:03+00:00,News: Oil & gold,Geopolitics escalation,"U.S., Israel launch renewed airstrikes on Iran, potential impacts on the oil market uncertain - KHOU",GC=F,0,,,,,open
+20270102081124-1648,2027-01-02T03:51:45+00:00,新聞: 人行/證監會,China easing / stimulus,陸LPR已連19月不動 專家估今年Q2起有望降息 - UDN,FXI,1,,,,,open
+20270102081124-1648,2027-01-02T03:51:45+00:00,新聞: 人行/證監會,China easing / stimulus,陸LPR已連19月不動 專家估今年Q2起有望降息 - UDN,ASHR,1,,,,,open
+20270102081124-1648,2027-01-02T03:51:45+00:00,新聞: 人行/證監會,China easing / stimulus,陸LPR已連19月不動 專家估今年Q2起有望降息 - UDN,^HSI,1,,,,,open
+20270102081127-1651,2027-01-02T05:31:40+00:00,News: Oil & gold,Crypto (general),US oil prices jump 7.3% to $86.50 amid Iran conflict - Crypto Briefing,BTC-USD,0,2027-01-02T05:32:00+00:00,46780.5,0.00245,,open
+20270102081127-1651,2027-01-02T05:31:40+00:00,News: Oil & gold,Crypto (general),US oil prices jump 7.3% to $86.50 amid Iran conflict - Crypto Briefing,ETH-USD,0,2027-01-02T05:32:00+00:00,1521.93,0.00248,,open
+20270102081127-1651,2027-01-02T05:31:40+00:00,News: Oil & gold,Crypto (general),US oil prices jump 7.3% to $86.50 amid Iran conflict - Crypto Briefing,CL=F,0,,,,,open
+20270102081127-1651,2027-01-02T05:31:40+00:00,News: Oil & gold,Crypto (general),US oil prices jump 7.3% to $86.50 amid Iran conflict - Crypto Briefing,GC=F,0,,,,,open
+20270102081129-1655,2027-01-02T04:25:17+00:00,News: Oil & gold,Stock market mention,Renewed attacks on Iran put fresh upward pressure on oil prices - Euronext Markets: Real-time Stock Market Data | live,SPY,0,,,,,open
+20270102081129-1655,2027-01-02T04:25:17+00:00,News: Oil & gold,Stock market mention,Renewed attacks on Iran put fresh upward pressure on oil prices - Euronext Markets: Real-time Stock Market Data | live,QQQ,0,,,,,open
+20270102081129-1655,2027-01-02T04:25:17+00:00,News: Oil & gold,Stock market mention,Renewed attacks on Iran put fresh upward pressure on oil prices - Euronext Markets: Real-time Stock Market Data | live,CL=F,0,,,,,open
+20270102081129-1655,2027-01-02T04:25:17+00:00,News: Oil & gold,Stock market mention,Renewed attacks on Iran put fresh upward pressure on oil prices - Euronext Markets: Real-time Stock Market Data | live,GC=F,0,,,,,open
+20270102081130-1659,2027-01-02T04:28:40+00:00,News: Oil & gold,Crypto (general),"Bitcoin Plunges 4%, Breaking Below $47,000; Will Global Oil Prices Surge Again? [U.S.-Iran War Resumes] - 파이낸셜뉴스",BTC-USD,0,2027-01-02T04:29:00+00:00,47120.1,-0.00689,,open
+20270102081130-1659,2027-01-02T04:28:40+00:00,News: Oil & gold,Crypto (general),"Bitcoin Plunges 4%, Breaking Below $47,000; Will Global Oil Prices Surge Again? [U.S.-Iran War Resumes] - 파이낸셜뉴스",ETH-USD,0,2027-01-02T04:29:00+00:00,1538.12,-0.01153,,open
+20270102081130-1659,2027-01-02T04:28:40+00:00,News: Oil & gold,Crypto (general),"Bitcoin Plunges 4%, Breaking Below $47,000; Will Global Oil Prices Surge Again? [U.S.-Iran War Resumes] - 파이낸셜뉴스",CL=F,0,,,,,open
+20270102081130-1659,2027-01-02T04:28:40+00:00,News: Oil & gold,Crypto (general),"Bitcoin Plunges 4%, Breaking Below $47,000; Will Global Oil Prices Surge Again? [U.S.-Iran War Resumes] - 파이낸셜뉴스",GC=F,0,,,,,open
